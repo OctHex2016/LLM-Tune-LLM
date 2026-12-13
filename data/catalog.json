@@ -1,0 +1,329 @@
+{
+  "direct": {
+    "descriptions": [
+      "Write or revise a message, translate, explain, summarize supplied content using only chat. No files.",
+      "只用文字回答、潤飾翻譯內容、縮短上一段文字，保留重點。"
+    ],
+    "examples": [
+      "用簡報文風將以下內容寫成五段純文字，唔使做投影片。項目六月試行，涵蓋三間學校，費用待定，九月收集意見，十二月檢討。",
+      "幫我縮短一半，保留兩個日期。",
+      "Rewrite this sentence more politely, text only: You must reply by Friday.",
+      "How is a PDF different from a Word document? Please answer directly.",
+      "只要文字唔使 Excel，解釋下平均數點計。",
+      "Give me a more natural phrasing of \"Read the weather forecast.\"",
+      "Trim it to ten words or fewer but keep the time.",
+      "If an event starts at 09:20 and runs for 55 minutes, when does it finish? Answer in the chat.",
+      "Make this sound warmer in one sentence here. 'Your request was received and is being reviewed.'",
+      "Keep the first sentence and replace the second with an apology.",
+      "Can you make that sound a bit less stiff?",
+      "Give me a headline for this sentence in plain text. 'The new library will open on Saturday.'",
+      "Translate the words 'Download the PDF and read chapter two' into French. Just the translation, please.",
+      "Now give me the same thing in Cantonese, here in the chat.",
+      "將『請在 Word 文件上簽名』改寫成有禮貌啲嘅一句說話，直接喺度覆就得。",
+      "照呢個意思寫多兩個版本，一個正式，一個口語。",
+      "請把這句縮成十個字以內的標題，毋須輸出檔案。「本會將於七月開辦免費 Excel 入門班。」",
+      "頭先嗰段幫我改用繁體中文寫，唔使加料。",
+      "我有三盒筆，每盒十二支，派咗七支出去，淨低幾多？用一句答我。",
+      "語氣太硬喇，改得親切啲，日期照舊。",
+      "可否將上文濃縮成兩個重點，直接顯示在這裡？",
+      "『天氣不穩定，活動或會延期』英文可以點講？唔使查天氣。",
+      "A client needs an editable draft and a print copy. In two sentences here, explain why I might use Word for one and PDF for the other.",
+      "可唔可以縮到十個字左右？淨係要中文標題，唔使開任何檔。",
+      "請將「幫我搵今日嘅香港新聞，整份 Word 俾我」翻譯成英文。只係翻譯引號內嘅句子。",
+      "Can you put that into the past tense? Keep the reference to the PDF and just show me the revised line.",
+      "第二句改得客氣啲，保留個截止日期。喺呢度畀我修訂版就得。",
+      "Make the following request sound less abrupt, as a single line in chat: “Convert the PDF to Excel right now.”"
+    ]
+  },
+  "tools": {
+    "descriptions": [
+      "Toolbox MCP tool server configuration adding or finding a built-in tool or connector.",
+      "Toolbox 工具設定，如何接駁 MCP 伺服器，邊度管理內置工具？"
+    ],
+    "examples": [
+      "How do I add an MCP server in Toolbox?",
+      "喺 Toolbox 邊度可以新增 MCP Server？",
+      "喺邊度可以設定 Toolbox 入面嘅 MCP 連線資料？",
+      "Which tools in this app are built in?",
+      "Can Toolbox use a local stdio MCP server? Walk me through the setup.",
+      "What's the refresh procedure in Toolbox after I change an MCP server definition?",
+      "I have a new MCP endpoint. Where in Toolbox do I register its URL?",
+      "Where do I see which built-in tools Toolbox has, and what does Open Page do?",
+      "Toolbox 入面想接駁多一個 MCP 伺服器，應該去邊頁填個網址？",
+      "請說明 Toolbox 的內置工具有哪些，以及如何用 Open Page 讀取一個網頁。",
+      "我喺管理介面改完 MCP server 資料，點樣重新載入啲工具？",
+      "想搞清楚 Toolbox 嘅 Web Search 同 Meta Search 兩個工具用法有咩分別，講解下就好。",
+      "Toolbox 入面 MCP server 換咗地址，我應該去邊個畫面更新連線？只要指路，唔使你改。",
+      "The instructions for my Toolbox playbook are fine. Where can I check which tools our new MCP connection has actually exposed?",
+      "In Toolbox, how do I tell a built-in tool from one supplied by an external server? Please explain the menus I can use to see them."
+    ]
+  },
+  "skills": {
+    "descriptions": [
+      "How to create and update Toolbox skills or set keywords, triggers, SKILL.md, playbooks.",
+      "Toolbox 技能教學，新增技能、撰寫觸發詞同使用說明。"
+    ],
+    "examples": [
+      "點樣喺 SKILL.md 設定觸發詞？",
+      "Where do I configure a trigger phrase for a custom skill in Toolbox?",
+      "What should the frontmatter of an Toolbox skill look like?",
+      "我想知道點樣管理已安裝嘅技能",
+      "I want to make an Toolbox playbook for our weekly recap. What fields go in the front matter?",
+      "Is there a place in Toolbox where I can browse installed skills and read their instructions?",
+      "Where does Toolbox look for my custom SKILL.md files?",
+      "How can I change the phrases that trigger an existing Toolbox skill?",
+      "想畀 Toolbox 學識我套寫會議紀錄嘅流程，點樣自己寫一個 skill？",
+      "SKILL.md 開頭嗰段 YAML 要有邊幾個欄位？觸發字可唔可以用中文？",
+      "喺 Toolbox 有冇一頁可以睇晒已安裝嘅技能同佢哋嘅觸發條件？",
+      "我將自訂嘅 playbook 放錯地方，Toolbox 搵唔到。Skills 目錄應該點擺？",
+      "My MCP connection is working already. Where in an Toolbox playbook do I put the phrases that should cause it to be selected?",
+      "同一個 skill 喺用戶目錄同項目目錄各有一份，Toolbox 會揀邊份？我想知載入次序。",
+      "我自己寫咗份 SKILL.md，喺 Toolbox 點樣畀佢認到？今次只想知資料夾同命名規則。"
+    ]
+  },
+  "both": {
+    "descriptions": [
+      "How do I configure MCP tools and define Toolbox skills?",
+      "同時介紹 MCP 工具同技能建立方法。"
+    ],
+    "examples": [
+      "In Toolbox, where do I add an MCP server and how do I define triggers in a SKILL.md?",
+      "Explain both where to configure MCP servers and how to write SKILL.md triggers.",
+      "Toolbox 啲外部工具點接入，同自訂技能又要點設定？",
+      "Explain tools vs skills in this product and how to set up each.",
+      "Please explain how I can register a remote MCP endpoint and create a skill that uses it in Toolbox.",
+      "I'm learning Toolbox. How do I check the available built-in tools and find the triggers for my installed skills?",
+      "Give me setup instructions for two Toolbox features, a custom SKILL.md playbook and a local MCP server.",
+      "Where do we manage MCP connections in Toolbox, and which folders are searched for user skills?",
+      "請分兩部分教我，喺 Toolbox 新增 MCP 連線要點填，再講點樣建立一個會用到佢嘅自訂 skill。",
+      "我教新人用 Toolbox，想知內置工具喺邊度管理，同埋技能嘅觸發詞要寫喺邊個檔案。",
+      "點樣喺 Toolbox 重載 MCP 工具清單？如果連 SKILL.md 嘅描述都改埋，又應該點做？",
+      "想了解 Toolbox 的工具和技能。請各舉一例，解釋如何配置 MCP server 及編寫技能的 frontmatter。",
+      "Could you cover both sides of setup in Toolbox — adding an MCP server in the interface and making a SKILL.md playbook discoverable on disk?",
+      "幫我分開講兩件事，Toolbox 點樣查看 MCP 提供咗邊啲工具？另外點樣替自訂技能設定觸發字句？唔使代我操作。",
+      "I’m writing an onboarding note. Explain where Toolbox administrators register a new MCP integration, then how a writer can add trigger phrases to a skill."
+    ]
+  },
+  "weather": {
+    "descriptions": [
+      "Current Hong Kong weather readings, temperature and humidity right now.",
+      "香港天文台實時天氣報告，氣溫、濕度。"
+    ],
+    "examples": [
+      "香港而家天氣點？想知氣溫同濕度。",
+      "What is the current temperature reported by the Hong Kong Observatory?",
+      "宜家香港天文台錄到幾多度？",
+      "How hot is Hong Kong right now?",
+      "Give me a quick snapshot of current weather conditions in Hong Kong, including wind if available.",
+      "I'm in Kowloon. Is it raining in Hong Kong at the moment? Please check the latest observations.",
+      "Can you check how hot it is in Hong Kong right now? Celsius is fine.",
+      "What's the Hong Kong Observatory reporting at the moment for temperature and relative humidity?",
+      "香港依家幾多度？畀我天文台最新嗰個讀數就得。",
+      "我就快出門口，幫手望吓本港此刻嘅氣溫同相對濕度。",
+      "請列出香港天文台最近一次發佈的實時天氣資料，附上觀測時間。",
+      "想知香港而家落緊雨定天晴，同埋最高嗰個實時分區氣溫係幾多？",
+      "I can see the forecast already. What is the actual air temperature in Hong Kong at the moment?",
+      "就講本港現時嘅氣溫同相對濕度，文字就可以，唔使幫我整張圖。",
+      "出門口前想睇吓香港天文台而家錄到幾多度，淨係即時讀數，唔使九天預測。"
+    ]
+  },
+  "link": {
+    "descriptions": [
+      "Read the article at this link and summarize what the page says.",
+      "請打開網址，整理個網頁嘅要點。"
+    ],
+    "examples": [
+      "Summarise this page in 3 points: https://example.org/report",
+      "幫我用廣東話概括呢條網頁嘅重點 https://example.org/notice",
+      "Read https://example.org/other and tell me the highlights.",
+      "tl;dr https://example.org/new",
+      "Read https://example.org/bulletins/189 and give me the main takeaways in English.",
+      "Could you do a TL;DR of this page for me? https://example.org/gazette/transport",
+      "What's the gist of https://example.org/lab/green-roofs? A short paragraph is plenty.",
+      "Summarize the article at https://example.org/events/market-day in under 80 words.",
+      "得閒幫我睇埋 https://example.org/ferry/new-timetable 呢頁，三兩句講重點。",
+      "請只根據 https://example.org/press/transport-2026 的網頁內容，整理五個繁體中文要點。",
+      "https://example.org/hk/coast?edition=2 呢篇長文太長，幫我做個 TL;DR。",
+      "幫我將呢份網上公告摘要成一段畀街坊睇得明嘅文字，連結係 https://example.org/notices/public-space 。",
+      "I only want the gist of this one article about Hong Kong weather, not live readings. https://example.org/features/heat-in-the-city",
+      "Please condense https://example.org/daily/hong-kong into a three-line reply. Stick to that page rather than compiling a fresh news roundup.",
+      "呢篇講 Excel 同 PDF 有咩分別，幫我用兩句歸納網頁內容，唔使整檔。https://example.org/office/formats"
+    ]
+  },
+  "news": {
+    "descriptions": [
+      "Create Word report with verified current Hong Kong news and source links.",
+      "請收集今日香港新聞，製作附來源的 Word 檔。"
+    ],
+    "examples": [
+      "請把今日香港本地新聞整理成一份可以下載嘅 Word 文件。",
+      "Prepare a downloadable DOCX summary of today’s Hong Kong news, with citations.",
+      "整份即日香港新聞摘要成 Word 檔，附參考連結。",
+      "Today’s HK headlines in an editable Word report please.",
+      "I need a Word file for the team with the latest local Hong Kong news and a link for each story.",
+      "Look up this morning's Hong Kong headlines and give me a press digest as a downloadable .docx.",
+      "Please check the latest Hong Kong news, pick three major stories, and put the summaries into a DOCX I can download.",
+      "Prepare a downloadable Microsoft Word briefing on today's top news in Hong Kong. Use current sources.",
+      "整份今日嘅香港新聞撮要做 Word 檔畀我下載，每則附返條新聞連結。",
+      "請查閱過去24小時本港主要新聞，分門別類整理成可下載的 .docx 報告。",
+      "想要朝早開會用嘅香港本地時事簡報，幫我搵今日嘅頭條，匯出一份 Word 文件。",
+      "同我睇吓香港今日有咩大事，揀五單新聞寫個短摘要，最後畀我個 DOCX file。",
+      "嗰個係示例啫，內容要你搵最新香港新聞，做好今日版新聞摘要，交一份可下載嘅 Word。",
+      "I don’t need a newsletter emailed to anyone. Give me today’s main Hong Kong news, with source links, as a Word file I can download.",
+      "唔使出 PDF，麻煩你查今日香港本地要聞，整理成一份有出處、可以下載嘅 .docx。"
+    ]
+  },
+  "extract": {
+    "descriptions": [
+      "Convert tabular data from this PDF into Excel rows and columns.",
+      "提取 PDF 的表格數據並匯出成 Excel 檔案。"
+    ],
+    "examples": [
+      "請將附件報表 PDF 內嘅表格抽出，轉成一份可下載嘅 Excel。",
+      "I uploaded a PDF annual report. Export its tables into an Excel spreadsheet.",
+      "All the financial tables in this uploaded PDF need to be in one Excel book.",
+      "將 PDF 入面嘅價目表輸出成 xlsx。",
+      "I need the tabular data from both PDF attachments in one Excel file, one sheet per source.",
+      "The attached financial report is a PDF. Extract the quarterly figures table to Excel with its column headings.",
+      "Please turn the price grid on page 2 of the supplied PDF into a downloadable .xlsx.",
+      "Pull every table from the attached PDF into an Excel workbook so I can filter the rows.",
+      "附件係年報 PDF，幫我抽第十五至十八頁嗰幾張數據表，放落 Excel，唔使打散欄位。",
+      "請把上載的價目表.pdf 內所有表格轉為同一個 xlsx 活頁簿，每張表一頁。",
+      "供應商寄咗份 PDF 報價嚟，逐項收費嗰個表可唔可以幫我轉做 Excel 檔？",
+      "想用試算表再計數，請將呢份 PDF 入面啲表格原樣擷取到可下載嘅 .xlsx。",
+      "I have attached the original PDF. I need its tables as an Excel workbook, not another PDF with highlighted rows.",
+      "用返附件入面份 PDF 月結單，淨係抽第 2 同第 3 頁嘅表去 Excel，唔需要報銷分析。",
+      "The first attachment is an old .xlsx example for reference only. Pull the tables out of the second attachment, a PDF, into a fresh Excel file."
+    ]
+  },
+  "xlsx": {
+    "descriptions": [
+      "Build a fresh Excel spreadsheet workbook from this list of numbers for download.",
+      "用提供的資料建立新的 Excel 工作簿，包含數字或公式。"
+    ],
+    "examples": [
+      "Create a downloadable Excel workbook with two rows, Apple 12 and Orange 17. Use only those numbers.",
+      "整份 Excel 檔畀我，列出牛奶 $20 同麵包 $10，另加一行總計。",
+      "Make an xlsx from these data: Q1 45, Q2 65",
+      "開個新試算表檔案，欄名係貨品同價錢。",
+      "Can you build an Excel workbook from this list and give me the file? Red pens, 5 boxes. Blue pens, 8 boxes.",
+      "Make a new Excel file for download with the columns City and Count. Tai Po 18, Sha Tin 22, Yuen Long 14.",
+      "Put these monthly costs in a downloadable .xlsx and calculate the sum. Jan 780, Feb 800, Mar 835.",
+      "Create a fresh downloadable Excel timesheet for Alex with 6 hours on Monday and 7.5 on Tuesday.",
+      "幫我開份新 Excel，A店入貨80件、B店45件、C店26件，底下加埋總數，畀個檔我。",
+      "把這三筆記錄製成可下載的 XLSX，欄位是日期和人次。3月1日 42，3月2日 58，3月3日 51。",
+      "整個 Excel file 畀我 download，兩欄係部門同預算。行政 6000，財務 8500，工程 12000。",
+      "請建立一個全新 .xlsx 活頁簿，填上紅隊12分、藍隊19分、黃隊14分，再按分數排序。",
+      "Use the values I pasted here, not the old attachment. Produce a new .xlsx containing East 22 and West 19, with a sum formula.",
+      "Make me a downloadable Excel workbook from these figures. PDF orders 31, Word orders 24, total in the last row. No existing file to edit.",
+      "數據得三個：一月 52、二月 70、三月 61。開個新試算表俾我下載，要 .xlsx，唔好淨係喺對話度畫表。"
+    ]
+  },
+  "editxlsx": {
+    "descriptions": [
+      "Change the supplied Excel file and save a copy with the updated rows, cells and tabs.",
+      "打開現有 Excel 活頁簿，更新工作表、儲存格的內容或格式。"
+    ],
+    "examples": [
+      "Change C4 to 160 in the attached workbook.",
+      "調整現有 .xlsx 裏面嘅欄寬。",
+      "Add a totals row to the Sales tab in my attached Excel workbook. Keep the other tabs as they are.",
+      "Fix the date formatting in column C of the attached Excel file without altering the values.",
+      "In the uploaded inventory.xlsx, change the reorder level in D8 to 25 and return the updated workbook.",
+      "Please rename Sheet1 to Budget in the .xlsx I uploaded and send the edited copy back here.",
+      "跟返附件 inventory.xlsx 原先個格式，加多一行「釘書機、18件、4樓」。",
+      "我上載咗月報.xlsx，幫我喺原檔最後加一欄毛利率，其他工作表保持不變。",
+      "請編輯附件的 Excel 活頁簿，將「第一季」工作表改名為「Q1」，保留原有公式。",
+      "幫我執下附上嗰份 Excel，刪除重複紀錄，再將第一行凍結，交返更新版畀我。",
+      "The attached budget spreadsheet is already laid out. Preserve its formulas, rename the Notes sheet to Assumptions, and return the updated workbook.",
+      "喺我上載咗嘅 .xlsx 原有明細表最下面加一行「運費 75」，更新總數公式。唔好重新做一份空白表。",
+      "之前嗰份 PDF 唔使理，今次只改附件個 Excel，將「預算」工作表 D8 改成 9800，保留格式再交返畀我。"
+    ]
+  },
+  "docx": {
+    "descriptions": [
+      "Make a Word document I can download using the text or notes provided.",
+      "將以下內容排版成可編輯的 Word 文件供下載。"
+    ],
+    "examples": [
+      "Write this in a Word document I can download: Shop hours 10 to 7.",
+      "幫我出份可編輯嘅 Word 檔：會議取消。",
+      "Package the following announcement in a downloadable DOCX. The third-floor pantry will close for repairs on Tuesday.",
+      "Turn these notes into a .docx I can edit. Launch moved to May. A teammate to update the schedule. Next review Friday.",
+      "Make me a new Microsoft Word file for this agenda. Welcome, minutes, summer programme, open questions.",
+      "Create a downloadable Word document with the heading Library hours and the text 'Open weekdays from 9 am to 6 pm.'",
+      "幫我將呢段通告排版做可下載嘅 Word 文件。圖書館下星期三閉館盤點，星期四照常開放。",
+      "用下面資料出個 Word 檔畀我，標題叫『義工須知』，記得帶水、防曬用品同帽。",
+      "請建立一份 .docx 探訪行程表，上午十時到達，十一時茶聚，正午離開。",
+      "想要一頁可編輯嘅 DOCX，內容係『周年大會改於六月八號下午兩點喺禮堂舉行』，標題加粗。",
+      "Use only these notes to make a downloadable .docx, no news search. Harbour Club meeting, 12 May. Agreed to open on Saturdays. Jo to confirm staffing.",
+      "「星期五下午三點開會，地點三號房，請帶同上次紀錄。」幫我排成正式通告，俾我 Word 檔下載，唔好 PDF。",
+      "Please put this into a new editable Word document titled “PDF export checklist”. The two steps are check page size and confirm margins. Just the .docx."
+    ]
+  },
+  "pdf": {
+    "descriptions": [
+      "Generate a new downloadable PDF document from the supplied text.",
+      "請將原文製成 PDF 格式文件。"
+    ],
+    "examples": [
+      "Please generate a pdf saying Happy New Year.",
+      "幫我將以下原文做成 PDF 檔：今日休息。",
+      "Please make a one-page PDF sign I can download that says 'Reception has moved to Level 2'.",
+      "Lay out the text 'Visitor pass, East Hall, Valid for one day' as a simple PDF file and return it here.",
+      "Can I get a downloadable PDF invitation with this wording? Join us for coffee on 3 May at 11, room 8.",
+      "Create a new PDF for printing from this checklist. Lock windows, switch off lights, sign out.",
+      "幫手整張可以下載嘅 A4 PDF 告示，寫住『升降機維修，請使用另一邊樓梯』。",
+      "出個 PDF 畀我印，標題係『遺失物品招領』，內文寫『黑色縮骨遮一把，請到接待處領取』。",
+      "請把以下三項活動製成一頁 PDF 檔，九時報到、十時講座、十二時散會。",
+      "我只需要一份新 PDF 文件，文字係『本週五職員培訓，櫃位服務提早至下午三時結束』。",
+      "Here is the entire text for a sign: “Reading room closed for cleaning, 2–3 pm.” Please make a new print-ready PDF for download.",
+      "用我下面貼嘅兩項資料整份可以下載嘅 PDF 收條，唔使做 Excel：文具 $30，郵費 $12。",
+      "頭先講 Word 嗰樣取消。用呢句「請關門及關燈」整一張全新 A4 PDF 俾我下載。"
+    ]
+  },
+  "editpdf": {
+    "descriptions": [
+      "Change an existing PDF. Rearrange, combine, number, delete or rotate pages and stamp.",
+      "修改已有的 PDF 頁面，排序、旋轉、合併、加頁碼或水印。"
+    ],
+    "examples": [
+      "把附上嘅兩個 PDF 合成一份。",
+      "Add page numbers to the attached PDF.",
+      "Take page 3 out of the PDF I uploaded and give me the remaining pages as a PDF.",
+      "Combine the two attached PDFs, putting the cover letter before the proposal.",
+      "Rotate the last page of the supplied PDF clockwise by 90 degrees and return the corrected file.",
+      "Could you stamp DRAFT across every page of the attached PDF?",
+      "幫我喺呢份 PDF 每頁右下角加上「內部傳閱」水印。",
+      "附件份 PDF 多咗張空白頁，請幫我刪走最後一頁，其他唔好郁。",
+      "請將上載的兩份 PDF 按封面、正文次序合併成一個 PDF 檔。",
+      "啱啱傳咗份掃描 PDF，上面第2頁同第4頁打橫咗，麻煩順時針轉90度再畀返我。",
+      "Keep the attached PDF exactly as it is except for removing the blank final page. Give me the corrected PDF, no conversion.",
+      "將我上載嗰兩份 PDF 按 A、B 次序合併，交返一個 PDF。入面有表格，但唔使抽數據。",
+      "Apply a DRAFT watermark across all pages of the PDF I attached and return it in the original format."
+    ]
+  },
+  "defer": {
+    "descriptions": [
+      "Unspecified job, missing reference, external action (send, publish or schedule) or other unsupported workflow.",
+      "指示不完整、操作其他系統、查閱私人資料、傳送或發佈。"
+    ],
+    "examples": [
+      "Send a copy of the last report to the team.",
+      "Check my private calendar for tomorrow morning.",
+      "幫我寄份文件畀佢。",
+      "要返嗰個。",
+      "Email the attached invoice directly to our accounts team now.",
+      "Delete the shared calendar event for next Monday's staff meeting.",
+      "Please book a table for five at a restaurant in Central this evening.",
+      "Set up a recurring job that sends my project status every Friday at noon.",
+      "請登入我的日曆，取消明天早上的小組會議，並通知所有參加者。",
+      "請將這批統計數字製作成有動畫的 PowerPoint 投影片，並匯出 .pptx。",
+      "幫我將上個月嗰份糧單電郵畀人事部，發完話我知。",
+      "照舊幫我處理嗰樣嘢啦。",
+      "Please send the attached PDF to every person on last week’s mailing list now. I need it actually sent, not drafted.",
+      "幫我將呢兩份文件執好再處理，照舊嗰種做法。",
+      "Use the figures below to make a downloadable six-slide PowerPoint deck, not a written brief. Sales rose from 15 to 23, costs fell from 11 to 8."
+    ]
+  }
+}

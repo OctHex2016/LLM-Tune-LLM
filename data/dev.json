@@ -1,0 +1,114 @@
+[
+  {
+    "q": "Please read https://example.org/community/gardens and give me the main points in a short paragraph.",
+    "y": "link"
+  },
+  {
+    "q": "Make an editable Word document for download using this announcement. The community library opens at noon on Saturday for the book sale.",
+    "y": "docx"
+  },
+  {
+    "q": "麻煩用『請帶走個人物品』呢幾個字排成一頁 A4 PDF 檔，畀我下載去印。",
+    "y": "pdf"
+  },
+  {
+    "q": "Make this message sound more welcoming in one sentence here in chat. Visitors must register at reception.",
+    "y": "direct"
+  },
+  {
+    "q": "整份可以下載嘅 DOCX 通知書，寫明下次家長會改咗星期四夜晚七點喺學校音樂室開。",
+    "y": "docx"
+  },
+  {
+    "q": "Can you show me where to add an MCP server in Toolbox and where to edit the trigger phrases for a skill?",
+    "y": "both"
+  },
+  {
+    "q": "Compile a short digest of the latest Hong Kong local headlines with source links and give me a downloadable Word document.",
+    "y": "news"
+  },
+  {
+    "q": "已經 upload 咗份報銷表.xlsx，請將原本個總額公式改到計埋第18行，保存返修改版。",
+    "y": "editxlsx"
+  },
+  {
+    "q": "呢條網頁講咩㗎？https://example.org/community/pool-rules 幫我用三句廣東話講晒重點。",
+    "y": "link"
+  },
+  {
+    "q": "Toolbox 入面個 MCP server 換咗地址，想知道點改設定同重新載入佢提供嘅工具。",
+    "y": "tools"
+  },
+  {
+    "q": "Create a new downloadable Excel sheet with these items and counts. Notebooks 35, markers 16, folders 9.",
+    "y": "xlsx"
+  },
+  {
+    "q": "想喺 Toolbox 加個 MCP 工具伺服器，仲要自訂一個技能。可唔可以分開講點登記伺服器同點填 SKILL.md？",
+    "y": "both"
+  },
+  {
+    "q": "What temperature and humidity is the Hong Kong Observatory reporting right now?",
+    "y": "weather"
+  },
+  {
+    "q": "我上載咗份 PDF 租金報告，麻煩將入面嘅分區租金表擷取成一份 Excel 檔。",
+    "y": "extract"
+  },
+  {
+    "q": "Turn this into a new printable PDF sign for the workshop door. Eye protection required in this area.",
+    "y": "pdf"
+  },
+  {
+    "q": "想為 Toolbox 寫個自訂 skill 做每週檢討，個技能資料夾同 SKILL.md 需要跟咩格式？",
+    "y": "skills"
+  },
+  {
+    "q": "幫我開份新嘅 Excel 檔，將兩隊義工人數填入去，星期六組15人，星期日組22人，計埋合共幾多人。",
+    "y": "xlsx"
+  },
+  {
+    "q": "幫我將『食完嘢記得執返好張枱』改成一句客氣啲嘅提示，直接打出嚟就得。",
+    "y": "direct"
+  },
+  {
+    "q": "In the uploaded PDF, move the map on the last page to immediately after the cover and save the revised PDF.",
+    "y": "editpdf"
+  },
+  {
+    "q": "Take the attendance tables from the attached PDF and export them to an Excel workbook with the same headings.",
+    "y": "extract"
+  },
+  {
+    "q": "In the Excel file I just attached, add a blank column called Renewal date after Member ID and return the revised workbook.",
+    "y": "editxlsx"
+  },
+  {
+    "q": "我準備帶小朋友出街，想睇香港天文台而家錄得嘅氣溫同天氣狀況，唔使預報。",
+    "y": "weather"
+  },
+  {
+    "q": "幫我入自己嘅日曆，將星期五晚嗰個網上會議改到下星期一朝早九點。",
+    "y": "defer"
+  },
+  {
+    "q": "幫我搵齊今朝香港主要新聞，撮要寫入一份 Word 檔加埋來源，畀我下載。",
+    "y": "news"
+  },
+  {
+    "q": "What should I put in my new Toolbox SKILL.md so the playbook is picked up when I type monthly stocktake?",
+    "y": "skills"
+  },
+  {
+    "q": "啱啱交咗份 PDF 畀你，入面第八頁印歪咗，幫我順時針轉九十度，再畀返個 PDF 我。",
+    "y": "editpdf"
+  },
+  {
+    "q": "Our Toolbox administrator needs to register a new MCP tool server. Which settings screen and fields should she use?",
+    "y": "tools"
+  },
+  {
+    "q": "Send an email to everyone in my marketing group to confirm that the launch has moved to Monday.",
+    "y": "defer"
+  }
+]
