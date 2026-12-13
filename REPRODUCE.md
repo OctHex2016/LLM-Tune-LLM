@@ -1,6 +1,6 @@
 # 點樣重現 134／140（95.7%）
 
-[廣東話文章](README.md) · [逐題結果](repro/reference.json) · [原始題目](repro/questions.json)
+[廣東話文章](ORIGINAL.md) · [逐題結果](repro/reference.json) · [原始題目](repro/questions.json)
 
 呢個實驗問嘅係「收到一句要求，應該揀邊個處理方法？」每題只有一個預先標好嘅答案。14 類各有 10 題，合共 70 題英文同 70 題廣東話或中英夾雜。全部係合成問題，冇用真實對話，冇連接 Octopus，亦唔會執行任何工具。
 

@@ -1,0 +1,68 @@
+{
+  "digests": {
+    "blind.json.gz": "d2ce89920b45bd9a87ef0e0faee87519d6340b54a45cc1a0bd90a171b5fb0a87",
+    "confirmation-outputs.json": "f0fae4de7e0c6fef5a809537f5393a73e68a496ec3b62640007412adee1654bc",
+    "lock.json": "1883c78db65d314e0d7ecc7e43767e0c8a36edb2fd6706604f41294ed0c037b8",
+    "confirmation-lock.json": "1191cf1faf9ee2c5e2398bbb80e806995b0df9a896af1b8ea5277a517627b521"
+  },
+  "first": {
+    "original": {
+      "correct": 243,
+      "total": 280,
+      "skip": 0,
+      "deferMiss": 2,
+      "fixed": 0,
+      "lost": 0
+    },
+    "routing": {
+      "correct": 246,
+      "total": 280,
+      "skip": 0,
+      "deferMiss": 2,
+      "fixed": 3,
+      "lost": 0
+    },
+    "hkPrompt": {
+      "correct": 253,
+      "total": 280,
+      "skip": 0,
+      "deferMiss": 2,
+      "fixed": 12,
+      "lost": 2
+    },
+    "hkFull": {
+      "correct": 256,
+      "total": 280,
+      "skip": 0,
+      "deferMiss": 2,
+      "fixed": 15,
+      "lost": 2
+    }
+  },
+  "second": {
+    "original": {
+      "correct": 248,
+      "total": 280,
+      "skip": 9,
+      "deferMiss": 2,
+      "fixed": 0,
+      "lost": 0
+    },
+    "rewrite": {
+      "correct": 258,
+      "total": 280,
+      "skip": 0,
+      "deferMiss": 1,
+      "fixed": 21,
+      "lost": 11
+    },
+    "examples": {
+      "correct": 270,
+      "total": 280,
+      "skip": 0,
+      "deferMiss": 0,
+      "fixed": 27,
+      "lost": 5
+    }
+  }
+}
