@@ -1,8 +1,6 @@
 # Keep the byte-level benchmark inputs stable on every checkout.
 *.json text eol=lf
 *.mjs text eol=lf
-*.vtt text eol=lf
 *.gz binary
-*.mp4 binary
 *.png binary
 *.gif binary

@@ -1,6 +1,6 @@
 # 點樣重現 134／140（95.7%）
 
-[廣東話文章](README.md) · [睇教學片](https://raw.githubusercontent.com/OctHex2016/LLM-Tune-LLM/main/media/walkthrough.mp4) · [下載字幕](media/walkthrough.zh-HK.vtt) · [逐題結果](repro/reference.json)
+[廣東話文章](README.md) · [逐題結果](repro/reference.json) · [原始題目](repro/questions.json)
 
 呢個實驗問嘅係「收到一句要求，應該揀邊個處理方法？」每題只有一個預先標好嘅答案。14 類各有 10 題，合共 70 題英文同 70 題廣東話或中英夾雜。全部係合成問題，冇用真實對話，冇連接 Octopus，亦唔會執行任何工具。
 
@@ -97,19 +97,3 @@ node reproduce.mjs --all
 - **重現 95.7%** 用 [reproduce.mjs](reproduce.mjs)。保留最初嘅合成題、例子、候選次序、提示詞同評分比重。只抽出分類需要嘅純函數，冇 Agent 執行器、正式工作區、資料庫或者批准權限。
 - **自己改比重、試新題** 用 [demo.mjs](demo.mjs) 同 [簡化版指南](GUIDE.md)。呢套可以自由做實驗，之前實跑 127／140。兩套用嘅詞彙同規則唔完全一樣，唔好將差距當成單一改動嘅效果。
 - 程式結束碼 `0` 代表預測同判斷路徑全部吻合，`1` 代表有差異或者略過咗題目，`2` 代表環境、檔案、輸入或服務令整次測試無法完成。
-
-## 教學片章節
-
-[廣東話合成旁白及內嵌字幕 · MP4](https://raw.githubusercontent.com/OctHex2016/LLM-Tune-LLM/main/media/walkthrough.mp4) · [獨立字幕檔](media/walkthrough.zh-HK.vtt)
-
-| 時間 | 內容 |
-| --- | --- |
-| 00:00 | 點解開試算表會畀人當成排程 |
-| 00:11 | 用一行指令離線重播 |
-| 00:23 | 點核對預錄輸出 |
-| 00:34 | 描述同例子各佔一半 |
-| 00:45 | 手計 0.815 點樣得出嚟 |
-| 00:56 | 規則、覆核同提早轉交 |
-| 01:09 | 追查第 42 題 |
-| 01:22 | 用兩個本機模型重跑 |
-| 01:37 | 睇懂 134／140 嘅意思 |
