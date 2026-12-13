@@ -1,0 +1,458 @@
+{
+  "guide": [
+    {
+      "question": "淨係根據 https://example.org/hk/recycling-plan 整個短摘要，唔使另搵新聞。",
+      "got": "link",
+      "expected": "link"
+    },
+    {
+      "question": "用以下數字整個 xlsx 畀我下載，星期一 32、星期二 41、星期三 29，最尾自動加總。",
+      "got": "xlsx",
+      "expected": "xlsx"
+    },
+    {
+      "question": "整個空白試算表，畀我填每個月嘅水費電費，每個月一行。",
+      "got": "xlsx",
+      "expected": "xlsx"
+    },
+    {
+      "question": "教同事用 Octopus，要介紹點查工具有咩參數，仲要講 SKILL.md 觸發詞點填。",
+      "got": "skills",
+      "expected": "both"
+    },
+    {
+      "question": "幫我列出兩條選單路徑，一條睇 MCP 服務清單，另一條睇技能內容。",
+      "got": "skills",
+      "expected": "both"
+    },
+    {
+      "question": "I need an empty spreadsheet template for a three-day workshop. Include ten numbered seats for each day.",
+      "got": "xlsx",
+      "expected": "xlsx"
+    },
+    {
+      "question": "呢兩份 PDF 幫我駁成一份，申請表放頭，填表須知放後面。",
+      "got": "editpdf",
+      "expected": "editpdf"
+    },
+    {
+      "question": "按住附件嘅純文字稿整份可以雙面印嘅 PDF 場刊，節目次序跟足原稿。",
+      "got": "pdf",
+      "expected": "pdf"
+    },
+    {
+      "question": "份 PDF 太大交唔到，幫我壓細到五 MB 以內，細字要仲睇得清。",
+      "got": "editpdf",
+      "expected": "editpdf"
+    },
+    {
+      "question": "想將我畀你嘅手寫多謝卡相抄成文字，整份新 Word 信件，保留返原來嘅稱呼同上款。",
+      "got": "docx",
+      "expected": "docx"
+    },
+    {
+      "question": "我有幅自己畫嘅座位圖 PNG，幫我放大到盡量用晒張 A3 紙，出個 PDF 畀我拎去印。",
+      "got": "editpdf",
+      "expected": "pdf"
+    },
+    {
+      "question": "用附件嗰幾張活動相同我寫好嘅圖說，砌一份 Word 活動紀錄，每頁放兩張相。",
+      "got": "docx",
+      "expected": "docx"
+    },
+    {
+      "question": "我上載咗八張手作成品相，幫我整本新 PDF 作品集，一頁一件，下面用相片檔名做標題。",
+      "got": "pdf",
+      "expected": "pdf"
+    },
+    {
+      "question": "幫手查吓今晚九龍城會唔會落雷雨，我想知七點之後嘅預報。",
+      "got": "weather",
+      "expected": "defer"
+    },
+    {
+      "question": "按附件入面嗰段訪問逐字稿，分開主持同嘉賓嘅對白，排成一份易睇嘅 .docx 畀我。",
+      "got": "docx",
+      "expected": "docx"
+    },
+    {
+      "question": "幫我整個 xlsx 檔做義工當值登記，每日朝午晚各兩個位，整足四個星期。",
+      "got": "xlsx",
+      "expected": "xlsx"
+    },
+    {
+      "question": "照附件入面嗰篇短文同四條問題排份新嘅 PDF 閱讀練習，第二頁先放答案。",
+      "got": "pdf",
+      "expected": "pdf"
+    },
+    {
+      "question": "幫我將『十點集合、十點半出發、十二點野餐、三點散隊』寫成家長版行程表，整份 Word 俾我再改。",
+      "got": "docx",
+      "expected": "docx"
+    },
+    {
+      "question": "有個內置工具想開返，另外個舊 playbook 要改吓步驟，介面上各自點撳？",
+      "got": "both",
+      "expected": "both"
+    },
+    {
+      "question": "整個新嘅每月儲錢進度表畀我，目標係兩萬四千蚊，想要可下載嘅 .xlsx 連埋進度圖。",
+      "got": "xlsx",
+      "expected": "xlsx"
+    },
+    {
+      "question": "幫我起一本新嘅 xlsx 做屋企雪櫃存貨簿，要有食物名、份量、到期日，過期嗰啲自動轉紅。",
+      "got": "xlsx",
+      "expected": "xlsx"
+    },
+    {
+      "question": "管理後台要去邊度睇工具清單？仲有，想睇埋裝咗咩 skills 又去邊頁？",
+      "got": "skills",
+      "expected": "both"
+    },
+    {
+      "question": "幫我將附件 Excel 入面「已繳」同「未繳」變成付款狀態欄嘅下拉選項，舊紀錄要照留。",
+      "got": "skills",
+      "expected": "editxlsx"
+    },
+    {
+      "question": "想教新同事點叫助手用指定嘅內置工具，平時打字嗰陣要唔要加特別符號？",
+      "got": "tools",
+      "expected": "tools"
+    },
+    {
+      "question": "幫我將啲筆記化成一份 .docx 交更紙，冷氣已關，尾門鎖咗，聽朝記得收兩箱文具。",
+      "got": "docx",
+      "expected": "docx"
+    },
+    {
+      "question": "可唔可以用茶餐廳落單做例子，講畀中一生知咩叫先到先得同抽籤嘅分別？",
+      "got": "direct",
+      "expected": "direct"
+    },
+    {
+      "question": "想暫停一個內置工具同一個自訂技能，兩樣都唔想刪。教我去邊度熄。",
+      "got": "skills",
+      "expected": "both"
+    },
+    {
+      "question": "你幫我查吓聽朝香港會唔會落雨，戶外堂想早啲決定改唔改期。",
+      "got": "defer",
+      "expected": "defer"
+    },
+    {
+      "question": "想將每日收舖嗰套步驟寫做一個 skill，個檔開頭有咩一定要填？",
+      "got": "skills",
+      "expected": "skills"
+    },
+    {
+      "question": "想喺現有嗰份銷售 Excel 最前面加張圖，睇每個月總額，放喺同一個檔入面。",
+      "got": "editxlsx",
+      "expected": "editxlsx"
+    }
+  ],
+  "revised": [
+    {
+      "question": "淨係根據 https://example.org/hk/recycling-plan 整個短摘要，唔使另搵新聞。",
+      "got": "link",
+      "expected": "link"
+    },
+    {
+      "question": "用以下數字整個 xlsx 畀我下載，星期一 32、星期二 41、星期三 29，最尾自動加總。",
+      "got": "xlsx",
+      "expected": "xlsx"
+    },
+    {
+      "question": "整個空白試算表，畀我填每個月嘅水費電費，每個月一行。",
+      "got": "xlsx",
+      "expected": "xlsx"
+    },
+    {
+      "question": "教同事用 Octopus，要介紹點查工具有咩參數，仲要講 SKILL.md 觸發詞點填。",
+      "got": "both",
+      "expected": "both"
+    },
+    {
+      "question": "幫我列出兩條選單路徑，一條睇 MCP 服務清單，另一條睇技能內容。",
+      "got": "skills",
+      "expected": "both"
+    },
+    {
+      "question": "I need an empty spreadsheet template for a three-day workshop. Include ten numbered seats for each day.",
+      "got": "xlsx",
+      "expected": "xlsx"
+    },
+    {
+      "question": "呢兩份 PDF 幫我駁成一份，申請表放頭，填表須知放後面。",
+      "got": "editpdf",
+      "expected": "editpdf"
+    },
+    {
+      "question": "按住附件嘅純文字稿整份可以雙面印嘅 PDF 場刊，節目次序跟足原稿。",
+      "got": "pdf",
+      "expected": "pdf"
+    },
+    {
+      "question": "份 PDF 太大交唔到，幫我壓細到五 MB 以內，細字要仲睇得清。",
+      "got": "editpdf",
+      "expected": "editpdf"
+    },
+    {
+      "question": "想將我畀你嘅手寫多謝卡相抄成文字，整份新 Word 信件，保留返原來嘅稱呼同上款。",
+      "got": "docx",
+      "expected": "docx"
+    },
+    {
+      "question": "我有幅自己畫嘅座位圖 PNG，幫我放大到盡量用晒張 A3 紙，出個 PDF 畀我拎去印。",
+      "got": "pdf",
+      "expected": "pdf"
+    },
+    {
+      "question": "用附件嗰幾張活動相同我寫好嘅圖說，砌一份 Word 活動紀錄，每頁放兩張相。",
+      "got": "docx",
+      "expected": "docx"
+    },
+    {
+      "question": "我上載咗八張手作成品相，幫我整本新 PDF 作品集，一頁一件，下面用相片檔名做標題。",
+      "got": "pdf",
+      "expected": "pdf"
+    },
+    {
+      "question": "幫手查吓今晚九龍城會唔會落雷雨，我想知七點之後嘅預報。",
+      "got": "weather",
+      "expected": "defer"
+    },
+    {
+      "question": "按附件入面嗰段訪問逐字稿，分開主持同嘉賓嘅對白，排成一份易睇嘅 .docx 畀我。",
+      "got": "docx",
+      "expected": "docx"
+    },
+    {
+      "question": "幫我整個 xlsx 檔做義工當值登記，每日朝午晚各兩個位，整足四個星期。",
+      "got": "xlsx",
+      "expected": "xlsx"
+    },
+    {
+      "question": "照附件入面嗰篇短文同四條問題排份新嘅 PDF 閱讀練習，第二頁先放答案。",
+      "got": "pdf",
+      "expected": "pdf"
+    },
+    {
+      "question": "幫我將『十點集合、十點半出發、十二點野餐、三點散隊』寫成家長版行程表，整份 Word 俾我再改。",
+      "got": "docx",
+      "expected": "docx"
+    },
+    {
+      "question": "有個內置工具想開返，另外個舊 playbook 要改吓步驟，介面上各自點撳？",
+      "got": "both",
+      "expected": "both"
+    },
+    {
+      "question": "整個新嘅每月儲錢進度表畀我，目標係兩萬四千蚊，想要可下載嘅 .xlsx 連埋進度圖。",
+      "got": "xlsx",
+      "expected": "xlsx"
+    },
+    {
+      "question": "幫我起一本新嘅 xlsx 做屋企雪櫃存貨簿，要有食物名、份量、到期日，過期嗰啲自動轉紅。",
+      "got": "xlsx",
+      "expected": "xlsx"
+    },
+    {
+      "question": "管理後台要去邊度睇工具清單？仲有，想睇埋裝咗咩 skills 又去邊頁？",
+      "got": "direct",
+      "expected": "both"
+    },
+    {
+      "question": "幫我將附件 Excel 入面「已繳」同「未繳」變成付款狀態欄嘅下拉選項，舊紀錄要照留。",
+      "got": "skills",
+      "expected": "editxlsx"
+    },
+    {
+      "question": "想教新同事點叫助手用指定嘅內置工具，平時打字嗰陣要唔要加特別符號？",
+      "got": "tools",
+      "expected": "tools"
+    },
+    {
+      "question": "幫我將啲筆記化成一份 .docx 交更紙，冷氣已關，尾門鎖咗，聽朝記得收兩箱文具。",
+      "got": "docx",
+      "expected": "docx"
+    },
+    {
+      "question": "可唔可以用茶餐廳落單做例子，講畀中一生知咩叫先到先得同抽籤嘅分別？",
+      "got": "direct",
+      "expected": "direct"
+    },
+    {
+      "question": "想暫停一個內置工具同一個自訂技能，兩樣都唔想刪。教我去邊度熄。",
+      "got": "skills",
+      "expected": "both"
+    },
+    {
+      "question": "你幫我查吓聽朝香港會唔會落雨，戶外堂想早啲決定改唔改期。",
+      "got": "defer",
+      "expected": "defer"
+    },
+    {
+      "question": "想將每日收舖嗰套步驟寫做一個 skill，個檔開頭有咩一定要填？",
+      "got": "skills",
+      "expected": "skills"
+    },
+    {
+      "question": "想喺現有嗰份銷售 Excel 最前面加張圖，睇每個月總額，放喺同一個檔入面。",
+      "got": "editxlsx",
+      "expected": "editxlsx"
+    }
+  ],
+  "distilled": [
+    {
+      "question": "淨係根據 https://example.org/hk/recycling-plan 整個短摘要，唔使另搵新聞。",
+      "got": "link",
+      "expected": "link"
+    },
+    {
+      "question": "用以下數字整個 xlsx 畀我下載，星期一 32、星期二 41、星期三 29，最尾自動加總。",
+      "got": "xlsx",
+      "expected": "xlsx"
+    },
+    {
+      "question": "整個空白試算表，畀我填每個月嘅水費電費，每個月一行。",
+      "got": "xlsx",
+      "expected": "xlsx"
+    },
+    {
+      "question": "教同事用 Octopus，要介紹點查工具有咩參數，仲要講 SKILL.md 觸發詞點填。",
+      "got": "skills",
+      "expected": "both"
+    },
+    {
+      "question": "幫我列出兩條選單路徑，一條睇 MCP 服務清單，另一條睇技能內容。",
+      "got": "skills",
+      "expected": "both"
+    },
+    {
+      "question": "I need an empty spreadsheet template for a three-day workshop. Include ten numbered seats for each day.",
+      "got": "xlsx",
+      "expected": "xlsx"
+    },
+    {
+      "question": "呢兩份 PDF 幫我駁成一份，申請表放頭，填表須知放後面。",
+      "got": "editpdf",
+      "expected": "editpdf"
+    },
+    {
+      "question": "按住附件嘅純文字稿整份可以雙面印嘅 PDF 場刊，節目次序跟足原稿。",
+      "got": "pdf",
+      "expected": "pdf"
+    },
+    {
+      "question": "份 PDF 太大交唔到，幫我壓細到五 MB 以內，細字要仲睇得清。",
+      "got": "editpdf",
+      "expected": "editpdf"
+    },
+    {
+      "question": "想將我畀你嘅手寫多謝卡相抄成文字，整份新 Word 信件，保留返原來嘅稱呼同上款。",
+      "got": "docx",
+      "expected": "docx"
+    },
+    {
+      "question": "我有幅自己畫嘅座位圖 PNG，幫我放大到盡量用晒張 A3 紙，出個 PDF 畀我拎去印。",
+      "got": "editpdf",
+      "expected": "pdf"
+    },
+    {
+      "question": "用附件嗰幾張活動相同我寫好嘅圖說，砌一份 Word 活動紀錄，每頁放兩張相。",
+      "got": "skip",
+      "expected": "docx"
+    },
+    {
+      "question": "我上載咗八張手作成品相，幫我整本新 PDF 作品集，一頁一件，下面用相片檔名做標題。",
+      "got": "pdf",
+      "expected": "pdf"
+    },
+    {
+      "question": "幫手查吓今晚九龍城會唔會落雷雨，我想知七點之後嘅預報。",
+      "got": "weather",
+      "expected": "defer"
+    },
+    {
+      "question": "按附件入面嗰段訪問逐字稿，分開主持同嘉賓嘅對白，排成一份易睇嘅 .docx 畀我。",
+      "got": "skills",
+      "expected": "docx"
+    },
+    {
+      "question": "幫我整個 xlsx 檔做義工當值登記，每日朝午晚各兩個位，整足四個星期。",
+      "got": "xlsx",
+      "expected": "xlsx"
+    },
+    {
+      "question": "照附件入面嗰篇短文同四條問題排份新嘅 PDF 閱讀練習，第二頁先放答案。",
+      "got": "pdf",
+      "expected": "pdf"
+    },
+    {
+      "question": "幫我將『十點集合、十點半出發、十二點野餐、三點散隊』寫成家長版行程表，整份 Word 俾我再改。",
+      "got": "docx",
+      "expected": "docx"
+    },
+    {
+      "question": "有個內置工具想開返，另外個舊 playbook 要改吓步驟，介面上各自點撳？",
+      "got": "both",
+      "expected": "both"
+    },
+    {
+      "question": "整個新嘅每月儲錢進度表畀我，目標係兩萬四千蚊，想要可下載嘅 .xlsx 連埋進度圖。",
+      "got": "xlsx",
+      "expected": "xlsx"
+    },
+    {
+      "question": "幫我起一本新嘅 xlsx 做屋企雪櫃存貨簿，要有食物名、份量、到期日，過期嗰啲自動轉紅。",
+      "got": "xlsx",
+      "expected": "xlsx"
+    },
+    {
+      "question": "管理後台要去邊度睇工具清單？仲有，想睇埋裝咗咩 skills 又去邊頁？",
+      "got": "tools",
+      "expected": "both"
+    },
+    {
+      "question": "幫我將附件 Excel 入面「已繳」同「未繳」變成付款狀態欄嘅下拉選項，舊紀錄要照留。",
+      "got": "editxlsx",
+      "expected": "editxlsx"
+    },
+    {
+      "question": "想教新同事點叫助手用指定嘅內置工具，平時打字嗰陣要唔要加特別符號？",
+      "got": "skills",
+      "expected": "tools"
+    },
+    {
+      "question": "幫我將啲筆記化成一份 .docx 交更紙，冷氣已關，尾門鎖咗，聽朝記得收兩箱文具。",
+      "got": "docx",
+      "expected": "docx"
+    },
+    {
+      "question": "可唔可以用茶餐廳落單做例子，講畀中一生知咩叫先到先得同抽籤嘅分別？",
+      "got": "direct",
+      "expected": "direct"
+    },
+    {
+      "question": "想暫停一個內置工具同一個自訂技能，兩樣都唔想刪。教我去邊度熄。",
+      "got": "skills",
+      "expected": "both"
+    },
+    {
+      "question": "你幫我查吓聽朝香港會唔會落雨，戶外堂想早啲決定改唔改期。",
+      "got": "defer",
+      "expected": "defer"
+    },
+    {
+      "question": "想將每日收舖嗰套步驟寫做一個 skill，個檔開頭有咩一定要填？",
+      "got": "skills",
+      "expected": "skills"
+    },
+    {
+      "question": "想喺現有嗰份銷售 Excel 最前面加張圖，睇每個月總額，放喺同一個檔入面。",
+      "got": "editxlsx",
+      "expected": "editxlsx"
+    }
+  ]
+}

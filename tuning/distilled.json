@@ -1,0 +1,16 @@
+{
+  "direct": "Answer in chat using general knowledge only: writing, explanation, math, translation, or coding help with no file, live data, or system access needed.",
+  "both": "Request asks about both tools/MCP and skills, or navigation guidance spanning both domains; takes priority over single-domain tools or skills labels.",
+  "tools": "Guidance on built-in tools or MCP services only; does not cover skills, playbooks, or SKILL.md content.",
+  "skills": "Guidance on skills, playbooks, or SKILL.md only; does not cover tools, MCP services, or their management.",
+  "weather": "Current measured or observed Hong Kong weather conditions only; does not cover future or hourly forecasts.",
+  "link": "Summarize or extract content from one specified public web page the user provides.",
+  "news": "Research current Hong Kong news topics and deliver findings as a Word document.",
+  "extract": "Extract tables or data from a PDF file and output them into an Excel workbook.",
+  "editxlsx": "Modify an existing spreadsheet: change formulas, data, formatting, or structure while preserving original records.",
+  "xlsx": "Create a new downloadable Excel workbook from supplied material or scratch, without editing an existing file.",
+  "docx": "Create a new Word document from supplied material, without editing an existing document.",
+  "editpdf": "Modify, combine, split, rotate, or fill an existing PDF file.",
+  "pdf": "Create a new PDF from supplied material, without editing an existing PDF.",
+  "defer": "Request needs live data, private access, future forecasts, actual sending, scheduling, or other actions the system cannot perform."
+}

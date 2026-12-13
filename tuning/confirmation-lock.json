@@ -1,0 +1,47 @@
+{
+  "chosen": "revised",
+  "selection": "Best on the 30 previous errors, break ties by earlier draft. Keep the first residual example per class for the final few-shot prompt.",
+  "primary": "examples",
+  "comparisons": [
+    "original",
+    "rewrite"
+  ],
+  "count": 280,
+  "targetCorrect": 266,
+  "sets": {
+    "hk-confirm-a.json": "a9111943009114c6a172a0de7c417ee30e587184120b4d860271288e221f2ac9",
+    "hk-confirm-b.json": "416dfa57d2b1025184bd9274d5a018f5c4850e88b0130144538cfdc034a18a5b"
+  },
+  "files": {
+    "repro/decision.mjs": "a967190d7719f970fa851a4197ee2981ef468b1c813a7ade86002f8fe2afab7d",
+    "tuning/teacher.mjs": "3b8949b8f40a5f13222e20e33f512233aba4cdacaf6e1f8cf8a146c5ad72a5d9",
+    "tuning/policy.mjs": "2d0e0cdde207b50d4e9d1f649e4d2aff0df186e93635bf1b23091a6ffc29d8c8",
+    "tuning/experiment.mjs": "a3ee6be2d1d7e507e86f6493380a6ce84ce6119b77f97f5b04cd8166b8190e89",
+    "tuning/hk.json": "11136d9fb4ef52fe03bd2b39e4063a9178c72bd8f6c1bf0520cd1ceaf3e28d24",
+    "tuning/en.json": "46f0c1dd147906b50cc01949bc342306ee2d08ba9a3cc5857ce34a6e879b250e",
+    "tuning/hk-v2.json": "538615edead6d4ea0cfcd3dd1ddf5f45161b76462733eaa16265f25a2139d5ce",
+    "tuning/en-v2.json": "fa07787951ced7d18060815da4651bd9c2ccccc26be48e4e6e969bbeef099fd7",
+    "tuning/hk-v3.json": "db333821ecca0e8400d53fb55cbdf47b62af5e09e4af322a01c61f34e0a54df9",
+    "tuning/en-v3.json": "f77308281a5f5a8d5419c49dd64d3f36cdd88c33247d70937d365e8d54993247",
+    "tuning/development.json.gz": "8c83916c0a743ed21e5e760c3e6605d0b1a432803058e667dd2a95e62dcf2e7d",
+    "tuning/feedback.json.gz": "0b19cc05d228c967c5a06d8312161b407adb5840fe04788c733f591628d02d7e",
+    "repro/benchmark.mjs": "d18144d2d35d86f9b713016c2966d1b411a37e7461fcf78f78a8d45025958778",
+    "repro/native.mjs": "a02b2d0a42bb1469978f019093672b5457d382ee048a81041ac067826e44263a",
+    "repro/intent.mjs": "76287c56b1909836885f2616bdb0f75f2ec3eff597aa5ff98b2d0699817d3c7c",
+    "repro/catalog.mjs": "e8739ff6c0cb3d828363912d24e36695af81abf022e665698ff3aedf1373c8c6",
+    "repro/examples.json": "909bdb7750eeba34fda7d19e0e20f95ad3048607b0b8a745abe69d6d291938c6",
+    "local-model.mjs": "1a8ffa2a3868d7c4f6600a7f1513e47a8393257d9ab56ebd4d36d161635f7621",
+    "test/tuning.test.mjs": "263e885391b9638ddcc9f30a2f13556e96a819c298b8d7f7577a6fd53d3be829",
+    "tune.mjs": "4b3111ac07b917ea02c50cc8dd927363b4810644428f87f6b3c2f9e70c1aec91",
+    "tuning/blind.json.gz": "d2ce89920b45bd9a87ef0e0faee87519d6340b54a45cc1a0bd90a171b5fb0a87",
+    "tuning/distilled.json": "9ca6a835d8ae12f62d3165139f129a2b6a1bc4e2beb6caf209616e3cf75c5f00",
+    "tuning/guide.json": "4769f3291d2465b0bce21208eb48e7d436316b831a43e22a4c6d557136aea0af",
+    "tuning/hk-blind-a.json": "2526ecffbf174d5f457c1556c0de8bafb6856d75a3d4f13c66ddc14fd1ebfb8c",
+    "tuning/hk-blind-b.json": "d29947c6a94ddf488b95ad67a4cd8dda5b81f4c68aa265458e388ad0edec2106",
+    "tuning/pipeline.mjs": "8d0528327f02c1e89a3ce9862f2303c9f6dbe34917f89f780595f1f80cdffbdb",
+    "tuning/revised.json": "d9d89160495e768043e48a696f26dc077220fc62b0db22ad5f19c72b1de233a3",
+    "tuning/second.mjs": "3cdff2a1d4407d2316f57e051d6dda23ac71f682dab334a807721db2b174cc43",
+    "tuning/confirmation.mjs": "c5ecb4efe9f6bd89705d5f7f4031800b20c9b1517f6befe70fbb32d13c085532",
+    "tuning/corrections.json": "5083c4d02d126d598675e279112c12a69fbfc0d61aa35841c6928bd9ca4fc4bd"
+  }
+}
