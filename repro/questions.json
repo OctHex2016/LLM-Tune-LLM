@@ -1,0 +1,702 @@
+[
+  {
+    "q": "幫我訂聽晚七點半尖沙咀四人枱，要真係落訂座。",
+    "y": "defer",
+    "lang": "hk"
+  },
+  {
+    "q": "Put these events in time order as plain text. Lunch 12:40, rehearsal 11:15, registration 9:30.",
+    "y": "direct",
+    "lang": "en"
+  },
+  {
+    "q": "幫我起一個 Excel 檔案，春季班同秋季班各一頁，放學員編號同出席次數。",
+    "y": "xlsx",
+    "lang": "hk"
+  },
+  {
+    "q": "I need the numerical tables from pages 6 to 9 of the supplied PDF report as an editable Excel workbook.",
+    "y": "extract",
+    "lang": "en"
+  },
+  {
+    "q": "可唔可以教下我點樣暫停其中一條 MCP 連線，其他連線照用？",
+    "y": "tools",
+    "lang": "hk"
+  },
+  {
+    "q": "份 PDF 每頁有個表，想逐頁匯入同一本 Excel，每個表一個分頁。",
+    "y": "extract",
+    "lang": "hk"
+  },
+  {
+    "q": "用呢三項起一份可以下載嘅 Excel 預算，場租 $840、物資 $210、車費 $90，加埋總額。",
+    "y": "xlsx",
+    "lang": "hk"
+  },
+  {
+    "q": "How humid is it in Hong Kong right now? Include the observation time if available.",
+    "y": "weather",
+    "lang": "en"
+  },
+  {
+    "q": "幫我抽走原本 PDF 入面第四頁嗰張白紙，其餘頁數照排。",
+    "y": "editpdf",
+    "lang": "hk"
+  },
+  {
+    "q": "淨係根據 https://example.org/hk/recycling-plan 整個短摘要，唔使另搵新聞。",
+    "y": "link",
+    "lang": "hk"
+  },
+  {
+    "q": "幫我做五頁有動畫嘅 PowerPoint 講月相變化，要畀個 pptx 檔我。",
+    "y": "defer",
+    "lang": "hk"
+  },
+  {
+    "q": "Octopus 入面有兩個 skill 個名好似，點樣睇佢哋各自嘅用法同關鍵字？",
+    "y": "skills",
+    "lang": "hk"
+  },
+  {
+    "q": "份 PDF 太長，另存一個版本淨係保留第一至第三頁。",
+    "y": "editpdf",
+    "lang": "hk"
+  },
+  {
+    "q": "想要個新嘅 PDF 檔可以印出嚟，內容係「借用器材後請放回原位」。",
+    "y": "pdf",
+    "lang": "hk"
+  },
+  {
+    "q": "Turn the tables in the uploaded PDF into an Excel file and leave out the paragraphs and page footers.",
+    "y": "extract",
+    "lang": "en"
+  },
+  {
+    "q": "幫我開份新 Excel 做借書記錄，要有書名、借出日同歸還日三欄。",
+    "y": "xlsx",
+    "lang": "hk"
+  },
+  {
+    "q": "Please cover two setup questions. How do I register an MCP server in Octopus, and what should I put in SKILL.md for a related playbook?",
+    "y": "both",
+    "lang": "en"
+  },
+  {
+    "q": "我想知作者喺呢條 link 想表達啲咩，請用廣東話簡單講。https://example.org/opinion/trees",
+    "y": "link",
+    "lang": "hk"
+  },
+  {
+    "q": "Please remove the blank final page of the PDF I uploaded and return a clean copy.",
+    "y": "editpdf",
+    "lang": "en"
+  },
+  {
+    "q": "將「打印前請確認 PDF 頁數」譯做日文，淨係畀翻譯我。",
+    "y": "direct",
+    "lang": "hk"
+  },
+  {
+    "q": "將兩份 PDF 附件合埋一份，流程表擺前面，地圖擺後面。",
+    "y": "editpdf",
+    "lang": "hk"
+  },
+  {
+    "q": "How can I tell whether a tool in Octopus comes with the app or comes from an external server?",
+    "y": "tools",
+    "lang": "en"
+  },
+  {
+    "q": "內置工具同 skill 喺 Octopus 入面有咩分別？每樣舉一個例子。",
+    "y": "both",
+    "lang": "hk"
+  },
+  {
+    "q": "用以下數字整個 xlsx 畀我下載，星期一 32、星期二 41、星期三 29，最尾自動加總。",
+    "y": "xlsx",
+    "lang": "hk"
+  },
+  {
+    "q": "What goes in the header of SKILL.md for a custom playbook? Please give me a tiny example in chat.",
+    "y": "skills",
+    "lang": "en"
+  },
+  {
+    "q": "Octopus 邊個畫面睇到而家接通咗幾多個 MCP server？",
+    "y": "tools",
+    "lang": "hk"
+  },
+  {
+    "q": "揀三單最新本港新聞，逐單加埋來源同時間，出份 DOCX。",
+    "y": "news",
+    "lang": "hk"
+  },
+  {
+    "q": "可唔可以分開講吓 Octopus 點連 MCP，同埋點寫一個新技能？",
+    "y": "both",
+    "lang": "hk"
+  },
+  {
+    "q": "Lay this out as a Word letter without sending it. Dear participants, the photo walk will begin at noon by the fountain.",
+    "y": "docx",
+    "lang": "en"
+  },
+  {
+    "q": "Rotate the second page of the attached PDF 90 degrees clockwise. Nothing else needs changing.",
+    "y": "editpdf",
+    "lang": "en"
+  },
+  {
+    "q": "Show me how to see an external tool’s name in the MCP list and how to reference it in a custom skill.",
+    "y": "both",
+    "lang": "en"
+  },
+  {
+    "q": "Can you pull the key takeaways from https://example.org/events/winter-fair?preview=1 and keep the dates?",
+    "y": "link",
+    "lang": "en"
+  },
+  {
+    "q": "I copied my procedure into a folder. How should I arrange the files so Octopus discovers it as a skill?",
+    "y": "skills",
+    "lang": "en"
+  },
+  {
+    "q": "寫份 Word 通告畀我下載，內容講清潔期間請由側門進入，前門會暫停使用。",
+    "y": "docx",
+    "lang": "hk"
+  },
+  {
+    "q": "Please move the timetable grids from this PDF into a spreadsheet. Keep the row and column headings.",
+    "y": "extract",
+    "lang": "en"
+  },
+  {
+    "q": "Combine the two supplied PDF files into one, with the maps after the welcome guide.",
+    "y": "editpdf",
+    "lang": "en"
+  },
+  {
+    "q": "直接幫我將附件份報價單電郵畀採購部，依家就寄。",
+    "y": "defer",
+    "lang": "hk"
+  },
+  {
+    "q": "上載咗份 stock.xlsx，請喺貨品名稱後面加多欄擺貨架編號，保留原有數據。",
+    "y": "editxlsx",
+    "lang": "hk"
+  },
+  {
+    "q": "Could you check the latest temperature at the Hong Kong Observatory and tell me whether it’s over 25°C?",
+    "y": "weather",
+    "lang": "en"
+  },
+  {
+    "q": "我有個整理會議紀錄嘅教學，想變成 Octopus 用到嘅 playbook。第一步點做？",
+    "y": "skills",
+    "lang": "hk"
+  },
+  {
+    "q": "呢張 PDF 單據入面嘅項目、數量同單價要變返 Excel 欄位，其他字唔使。",
+    "y": "extract",
+    "lang": "hk"
+  },
+  {
+    "q": "整個空白試算表，畀我填每個月嘅水費電費，每個月一行。",
+    "y": "xlsx",
+    "lang": "hk"
+  },
+  {
+    "q": "幫我撮寫呢份通告嘅重點，記得保留截止日期。https://example.org/hk/call-for-proposals",
+    "y": "link",
+    "lang": "hk"
+  },
+  {
+    "q": "Please format these instructions into a PDF I can download. Fold the card, write your name, place it in the box.",
+    "y": "pdf",
+    "lang": "en"
+  },
+  {
+    "q": "Take the signed form from the attachment and email it to the committee now.",
+    "y": "defer",
+    "lang": "en"
+  },
+  {
+    "q": "Please turn ‘The gate is stuck again, use the back door’ into a courteous one-line notice here in chat.",
+    "y": "direct",
+    "lang": "en"
+  },
+  {
+    "q": "Draw up a blank visitor log as a new PDF with spaces for date, arrival time and initials.",
+    "y": "pdf",
+    "lang": "en"
+  },
+  {
+    "q": "我想知內置嘅 search_rag 同 web_search 兩個工具各自搵邊度嘅資料。",
+    "y": "tools",
+    "lang": "hk"
+  },
+  {
+    "q": "將我附上嘅 PDF 價目表抽出嚟，轉做 Excel，貨號要保留開頭嘅零。",
+    "y": "extract",
+    "lang": "hk"
+  },
+  {
+    "q": "Book a table for three at a family restaurant in Central on Saturday at 7 pm. Go ahead and reserve it.",
+    "y": "defer",
+    "lang": "en"
+  },
+  {
+    "q": "如果外部工具改咗名，喺邊度重新讀取 MCP 名單？用嗰個工具嘅 playbook 又要點改？",
+    "y": "both",
+    "lang": "hk"
+  },
+  {
+    "q": "Create a printable PDF sign with this sentence in large letters. Please queue along the wall.",
+    "y": "pdf",
+    "lang": "en"
+  },
+  {
+    "q": "Research this morning’s Hong Kong headlines and prepare a short Word briefing I can download.",
+    "y": "news",
+    "lang": "en"
+  },
+  {
+    "q": "一個技能可唔可以加多個廣東話觸發詞？想知設定方法。",
+    "y": "skills",
+    "lang": "hk"
+  },
+  {
+    "q": "Add a small Draft watermark to the pages of the attached PDF, keeping all the diagrams in place.",
+    "y": "editpdf",
+    "lang": "en"
+  },
+  {
+    "q": "I only need pages 4 through 7 from this existing PDF. Save them together in a smaller PDF.",
+    "y": "editpdf",
+    "lang": "en"
+  },
+  {
+    "q": "幫我改附件個 Excel，將第二個分頁改名做「已核實」，其他唔郁。",
+    "y": "editxlsx",
+    "lang": "hk"
+  },
+  {
+    "q": "Find the latest Hong Kong news across transport and community issues. I need a downloadable .docx with links.",
+    "y": "news",
+    "lang": "en"
+  },
+  {
+    "q": "上網睇下今朝香港有咩大事，整理成一份 Word 新聞簡報畀我下載。",
+    "y": "news",
+    "lang": "hk"
+  },
+  {
+    "q": "每逢星期五收工前幫我搵香港新聞，再自動傳落我手機。",
+    "y": "defer",
+    "lang": "hk"
+  },
+  {
+    "q": "幫「街坊二手書交換日」諗五個短啲嘅標語，直接喺對話貼出嚟。",
+    "y": "direct",
+    "lang": "hk"
+  },
+  {
+    "q": "https://example.org/reports/water-use 呢版內容太長，可唔可以概括做五點？",
+    "y": "link",
+    "lang": "hk"
+  },
+  {
+    "q": "Look up the biggest developments in Hong Kong today and put a short digest in an editable Word file.",
+    "y": "news",
+    "lang": "en"
+  },
+  {
+    "q": "幫我將呢段字排做 Word 文件，標題用「場地安排」，內文係「羽毛球班改用三號場」。",
+    "y": "docx",
+    "lang": "hk"
+  },
+  {
+    "q": "將以下兩點做成 .docx 備忘錄，一係帶水樽，二係穿運動鞋，唔使寄出去。",
+    "y": "docx",
+    "lang": "hk"
+  },
+  {
+    "q": "Condense the argument on this page into one paragraph for a student audience. https://example.org/library/quiet-zones",
+    "y": "link",
+    "lang": "en"
+  },
+  {
+    "q": "幫我做張空白 PDF 點名紙，預留二十行畀人寫名。",
+    "y": "pdf",
+    "lang": "hk"
+  },
+  {
+    "q": "Please prepare a Word document for download with a two-column list. Morning shift, Gate A. Afternoon shift, Gate C.",
+    "y": "docx",
+    "lang": "en"
+  },
+  {
+    "q": "How much ribbon is left from 12 metres if I cut seven pieces of 85 cm each? Just show the calculation.",
+    "y": "direct",
+    "lang": "en"
+  },
+  {
+    "q": "The PDF has one attendance table per class. Put the tables into separate sheets of one .xlsx file.",
+    "y": "extract",
+    "lang": "en"
+  },
+  {
+    "q": "Please set up a daily Hong Kong weather alert and deliver it to my phone at 6:45 every morning.",
+    "y": "defer",
+    "lang": "en"
+  },
+  {
+    "q": "香港天文台而家錄得幾多度呀？",
+    "y": "weather",
+    "lang": "hk"
+  },
+  {
+    "q": "Please rename the last tab in the workbook I uploaded from Trial to Confirmed and save a revised copy.",
+    "y": "editxlsx",
+    "lang": "en"
+  },
+  {
+    "q": "I need a PDF version of this short notice for the front door. Closed for stocktaking on Friday.",
+    "y": "pdf",
+    "lang": "en"
+  },
+  {
+    "q": "Where can I read what an installed Octopus skill actually instructs the assistant to do?",
+    "y": "skills",
+    "lang": "en"
+  },
+  {
+    "q": "I have a minute before the meeting. What’s the gist of https://example.org/community/pool-renovation ?",
+    "y": "link",
+    "lang": "en"
+  },
+  {
+    "q": "Prepare an animated six-slide PowerPoint presentation about how a rainbow forms. I need the .pptx.",
+    "y": "defer",
+    "lang": "en"
+  },
+  {
+    "q": "用口語解釋一下點解冬天沖完涼塊鏡會起霧，兩三句就夠。",
+    "y": "direct",
+    "lang": "hk"
+  },
+  {
+    "q": "What temperature is the Hong Kong Observatory reporting at the moment?",
+    "y": "weather",
+    "lang": "en"
+  },
+  {
+    "q": "Create a Word handout containing the following three rules. Wear indoor shoes, return equipment, keep exits clear.",
+    "y": "docx",
+    "lang": "en"
+  },
+  {
+    "q": "我想自己寫個 skill，個 SKILL.md 開頭嗰幾行應該點填？",
+    "y": "skills",
+    "lang": "hk"
+  },
+  {
+    "q": "喺現有 PDF 每頁右下角加細細個頁碼，封面就唔使加。",
+    "y": "editpdf",
+    "lang": "hk"
+  },
+  {
+    "q": "Make a one-page PDF menu using these items. Dumplings $24, noodles $29, lemon tea $12.",
+    "y": "pdf",
+    "lang": "en"
+  },
+  {
+    "q": "我上載嗰份 PDF 第三頁打橫咗，請順時針轉九十度再存檔。",
+    "y": "editpdf",
+    "lang": "hk"
+  },
+  {
+    "q": "Extract the item and price columns from the tables in the attached PDF catalogue and save them to Excel.",
+    "y": "extract",
+    "lang": "en"
+  },
+  {
+    "q": "請喺附上嘅 Excel 將 C7 嗰個「未交」改做「已交」，唔好變啲格式。",
+    "y": "editxlsx",
+    "lang": "hk"
+  },
+  {
+    "q": "出門口前幫我查一查沙田區即時氣溫，睇天文台最新嗰次讀數。",
+    "y": "weather",
+    "lang": "hk"
+  },
+  {
+    "q": "Prepare a downloadable Excel file with two tabs named Stock In and Stock Out. Put Date, Item and Quantity on both.",
+    "y": "xlsx",
+    "lang": "en"
+  },
+  {
+    "q": "I’m writing an Octopus onboarding checklist. Where do new admins see the MCP connections and where do they inspect installed skills?",
+    "y": "both",
+    "lang": "en"
+  },
+  {
+    "q": "整張可編輯嘅 DOCX 報名表，預留姓名、組別、簽名三個位。",
+    "y": "docx",
+    "lang": "hk"
+  },
+  {
+    "q": "下面兩句整成直向 PDF 畀我下載。「新書展覽由九月開始。歡迎到圖書館參觀。」",
+    "y": "pdf",
+    "lang": "hk"
+  },
+  {
+    "q": "I’m heading out in Kowloon. Are there any current rain readings from the Hong Kong Observatory?",
+    "y": "weather",
+    "lang": "en"
+  },
+  {
+    "q": "Walk me through connecting a new MCP service to Octopus using its web address.",
+    "y": "tools",
+    "lang": "en"
+  },
+  {
+    "q": "From these totals, create a new .xlsx with a grand total formula. East 91, West 83, Central 124.",
+    "y": "xlsx",
+    "lang": "en"
+  },
+  {
+    "q": "有四箱蘋果，每箱廿四個，食咗十七個仲剩幾多？",
+    "y": "direct",
+    "lang": "hk"
+  },
+  {
+    "q": "Yesterday was chilly in Hong Kong. What’s the actual temperature outside now?",
+    "y": "weather",
+    "lang": "en"
+  },
+  {
+    "q": "睇下呢篇講舊區嘅文章，三句話我知主要講乜。https://example.org/hk/old-streets",
+    "y": "link",
+    "lang": "hk"
+  },
+  {
+    "q": "Suggest three short subject lines for an email about a lost umbrella. I’ll type the message myself.",
+    "y": "direct",
+    "lang": "en"
+  },
+  {
+    "q": "想要份可以再改嘅 Word 文件，內容係今日香港主要時事，麻煩你搵埋資料。",
+    "y": "news",
+    "lang": "hk"
+  },
+  {
+    "q": "教同事用 Octopus，要介紹點查工具有咩參數，仲要講 SKILL.md 觸發詞點填。",
+    "y": "both",
+    "lang": "hk"
+  },
+  {
+    "q": "我要一份 Word 檔，第一段寫「茶會下午三點開始」，第二段寫「地點係二樓禮堂」。",
+    "y": "docx",
+    "lang": "hk"
+  },
+  {
+    "q": "Translate this into natural Cantonese. ‘The Excel workshop is moving to room 206.’",
+    "y": "direct",
+    "lang": "en"
+  },
+  {
+    "q": "查下今日香港交通同社區方面嘅新聞，整份一頁紙 Word 報告，附原文連結。",
+    "y": "news",
+    "lang": "hk"
+  },
+  {
+    "q": "幫我做過去一日嘅港聞摘要，核實報道之後放落 .docx 入面。",
+    "y": "news",
+    "lang": "hk"
+  },
+  {
+    "q": "幫我列出兩條選單路徑，一條睇 MCP 服務清單，另一條睇技能內容。",
+    "y": "both",
+    "lang": "hk"
+  },
+  {
+    "q": "I see open_url and crawl_site among the built-in tools. Explain the difference for someone new to Octopus.",
+    "y": "tools",
+    "lang": "en"
+  },
+  {
+    "q": "Give me a plain English summary of the notice at https://example.org/sports/junior-league including who is eligible.",
+    "y": "link",
+    "lang": "en"
+  },
+  {
+    "q": "現有工作簿入面，幫我將銷售額嗰欄轉做港幣格式，存多一份畀我。",
+    "y": "editxlsx",
+    "lang": "hk"
+  },
+  {
+    "q": "How do I make an Octopus skill respond to a second name without duplicating the entire skill?",
+    "y": "skills",
+    "lang": "en"
+  },
+  {
+    "q": "我份試算表首行一捲就睇唔到，幫我凍結返標題行再畀修改版我。",
+    "y": "editxlsx",
+    "lang": "hk"
+  },
+  {
+    "q": "Turn this note into an editable .docx with the heading Room Change. The watercolour class will meet in Studio 5.",
+    "y": "docx",
+    "lang": "en"
+  },
+  {
+    "q": "幫我將呢個餐牌排成一頁 PDF，粟米湯 $18、焗飯 $48、凍檸茶 $14。",
+    "y": "pdf",
+    "lang": "hk"
+  },
+  {
+    "q": "啱啱落完雨，想睇香港現時相對濕度係幾多。",
+    "y": "weather",
+    "lang": "hk"
+  },
+  {
+    "q": "今日唔想睇預報，畀我香港依家嘅溫度同濕度就得。",
+    "y": "weather",
+    "lang": "hk"
+  },
+  {
+    "q": "Make a fresh Excel workbook for my café receipts. Tea $12, toast $19, juice $15. Calculate the average price.",
+    "y": "xlsx",
+    "lang": "en"
+  },
+  {
+    "q": "I need to update my Octopus notes. Tell me how to refresh an MCP provider’s tools and how to revise a skill’s trigger words.",
+    "y": "both",
+    "lang": "en"
+  },
+  {
+    "q": "The March tab in my existing Excel file is missing the last three rows in the sum. Fix that and return the workbook.",
+    "y": "editxlsx",
+    "lang": "en"
+  },
+  {
+    "q": "Can you explain how Octopus built-in tools differ from skills, with one example of each?",
+    "y": "both",
+    "lang": "en"
+  },
+  {
+    "q": "Where can our Octopus admin inspect the functions exposed by a connected MCP server?",
+    "y": "tools",
+    "lang": "en"
+  },
+  {
+    "q": "新手想接個外部工具入 Octopus，填 MCP 網址嗰版點入？",
+    "y": "tools",
+    "lang": "hk"
+  },
+  {
+    "q": "Make a DOCX covering three current local news stories from Hong Kong, with the source for each.",
+    "y": "news",
+    "lang": "en"
+  },
+  {
+    "q": "In the supplied Excel tracker, highlight overdue items in red and preserve the existing formula in column H.",
+    "y": "editxlsx",
+    "lang": "en"
+  },
+  {
+    "q": "幫我擷取 PDF 附件第二頁嘅收支表，畀返個 .xlsx 我。",
+    "y": "extract",
+    "lang": "hk"
+  },
+  {
+    "q": "Open my attached expenses.xlsx and widen column B so the full descriptions fit. Leave the totals untouched.",
+    "y": "editxlsx",
+    "lang": "en"
+  },
+  {
+    "q": "I need an empty spreadsheet template for a three-day workshop. Include ten numbered seats for each day.",
+    "y": "xlsx",
+    "lang": "en"
+  },
+  {
+    "q": "Read https://example.org/heritage/ferry and give me three facts from the article in simple words.",
+    "y": "link",
+    "lang": "en"
+  },
+  {
+    "q": "睇下我個人郵箱入面今朝有邊幾封未讀電郵，列寄件人畀我。",
+    "y": "defer",
+    "lang": "hk"
+  },
+  {
+    "q": "整張 A4 PDF 告示，寫住「小心地滑」，大字置中。",
+    "y": "pdf",
+    "lang": "hk"
+  },
+  {
+    "q": "I need a DOCX sign-up form with a title, a line for a name and three blank lines for suggestions.",
+    "y": "docx",
+    "lang": "en"
+  },
+  {
+    "q": "撳入 Octopus 邊度可以睇到一個技能嘅完整說明？",
+    "y": "skills",
+    "lang": "hk"
+  },
+  {
+    "q": "Our MCP connection is set up, but its provider renamed a command. How do I refresh the list in Octopus?",
+    "y": "tools",
+    "lang": "en"
+  },
+  {
+    "q": "Update cell D12 of the attached spreadsheet from 500 to 650. I still need the original formatting.",
+    "y": "editxlsx",
+    "lang": "en"
+  },
+  {
+    "q": "喺 Octopus 點先分得出個功能係原生工具定 MCP 提供㗎？",
+    "y": "tools",
+    "lang": "hk"
+  },
+  {
+    "q": "Can I see which phrases would activate my Octopus translation skill before I try it?",
+    "y": "skills",
+    "lang": "en"
+  },
+  {
+    "q": "幫我執靚呢句英文，打喺度就得。The meeting have been delayed by ten minute.",
+    "y": "direct",
+    "lang": "hk"
+  },
+  {
+    "q": "For our team meeting, check the Hong Kong press from the past 24 hours and prepare a one-page Word report.",
+    "y": "news",
+    "lang": "en"
+  },
+  {
+    "q": "請將 PDF 報告入面啲統計表匯出做試算表，欄名跟原文。",
+    "y": "extract",
+    "lang": "hk"
+  },
+  {
+    "q": "今日香港而家有冇地方落緊雨？想知最近嘅實測情況。",
+    "y": "weather",
+    "lang": "hk"
+  },
+  {
+    "q": "Build an Excel sheet for tracking books on loan. I need columns for title, borrower, due date and return date.",
+    "y": "xlsx",
+    "lang": "en"
+  },
+  {
+    "q": "Look in my private calendar and tell me whether I have anything booked for next Tuesday afternoon.",
+    "y": "defer",
+    "lang": "en"
+  }
+]
