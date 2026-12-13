@@ -1,0 +1,5 @@
+{
+  "help": "Two-step: (1) identify whether the user asks about MCP tools (e.g. listing services, checking tool parameters, calling functions) or skills (e.g. SKILL.md trigger words, workflow guidance); (2) if both appear, label both. When the user asks to list or compare menu paths for tools vs skills, or mentions both tool and skill in one request, always label both — do not default to skills alone. Pure chat stays direct.",
+  "page": "用戶提供 URL 並要求摘要該頁面內容就係 link。HK 天氣實時觀測就係 weather。需要登入、私有數據或無法存取嘅來源一律 defer，唔好假設可以讀到內容。",
+  "sheet": "用戶要求建立新試算表係 xlsx，即使話「空白」或「模板」都係。提及內容入面嘅日期或自動加總唔代表延遲執行。改已有檔案係 editxlsx，從 PDF 抽表格係 extract，唔好混淆。"
+}

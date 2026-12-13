@@ -1,0 +1,5 @@
+{
+  "help": "When the user asks to list or compare available tools and skills (e.g. MCP tools, SKILL.md triggers, skill content), classify as both rather than tools or skills alone, because the request spans both domains. Only pick tools or skills when the user focuses on exactly one side.",
+  "page": "When the user supplies a URL and asks for a summary of that page's content, classify as link. Do not defer just because the URL is external or unfamiliar—defer is only for requests that need unsupported actions like scheduling or sending private data.",
+  "sheet": "When the user asks to create a new spreadsheet (even if described as blank or template), classify as xlsx. When they supply numbers and ask for a workbook with calculations, also xlsx. Only defer if the request involves editing an existing file (editxlsx) or extracting tables from a PDF (extract)."
+}

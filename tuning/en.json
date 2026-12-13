@@ -1,0 +1,5 @@
+{
+  "help": "When a request asks to list, compare, or explain available tools, skills, or their parameters/trigger words, classify as both rather than tools or skills alone. Only use tools or skills when the request clearly targets one domain exclusively.",
+  "page": "When the user supplies a URL and asks for a summary or extraction of that page's content, classify as link. Do not defer merely because the URL is unfamiliar or the content is behind a login.",
+  "sheet": "When the user asks to create a new spreadsheet, generate a template, or produce tabular data as a downloadable file (including blank templates with specified structure), classify as xlsx. Do not defer spreadsheet creation requests just because the data is simple or the template is empty."
+}

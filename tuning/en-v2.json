@@ -1,0 +1,5 @@
+{
+  "help": "Use 'both' when the request covers tools and skills in separate clauses. Use 'tools' or 'skills' only when one domain is exclusively targeted. If the request asks to schedule, send, or use private data, classify as defer.",
+  "page": "Use 'link' when the user supplies a URL and asks for a summary or extraction of its content. Use 'weather' for current HK observations. Defer if the URL requires login or the request involves unsupported external actions.",
+  "sheet": "Use 'xlsx' for creating a new workbook, building a template, or generating tabular data as a downloadable file. Use 'editxlsx' to modify an existing file. Use 'extract' for PDF-to-workbook conversion. Defer unsupported operations."
+}

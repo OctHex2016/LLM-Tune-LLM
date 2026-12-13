@@ -97,7 +97,7 @@ const skip = reason => ({ kind: 'skip', reason });
 
 // Index only the versioned synthetic corpus. Native vectors stay in process,
 // per provider instance. A failed/aborted warmup never publishes partial data.
-export function createLocalDecision(provider) {
+export function createLocalDecision(provider, { reviewLayout, refinePrompt, includePage } = {}) {
   let rank;
   async function prepare(signal) {
     if (rank) return;
@@ -119,7 +119,10 @@ export function createLocalDecision(provider) {
     if (!intent || intent.length > 2000 || sourceText) return skip('excluded');
     if (skipPrivate.test(intent) || privateLiteral.test(intent)) return pass('private_scope');
     const action = assessRouteAction(question);
-    if (action === 'action' || action === 'possible_action') return pass(action);
+    if (action === 'action') return pass(action);
+    // Experimental classification only. A soft flag must still reach review,
+    // never automatic agreement. With no options the original veto is unchanged.
+    if (action === 'possible_action' && !reviewLayout?.(intent)) return pass(action);
     const catalog = planCatalog(inventory);
     const rule = routeHint(intent);
     if (rule && !Object.hasOwn(catalog, rule)) return pass('unavailable');
@@ -144,7 +147,9 @@ export function createLocalDecision(provider) {
     const reviewSignal = AbortSignal.any([signal, AbortSignal.timeout(4000)]);
     if (!await provider.ready({ signal: reviewSignal, reviewer: true })) return skip('reviewer_unavailable');
     const menu = reviewMenu(names, rule, vote, intent);
-    const name = await provider.review(messages(input, menu), { signal: reviewSignal });
+    if (names.includes('link') && !menu.includes('link') && includePage?.(intent)) menu.unshift('link');
+    const prompt = messages(input, menu);
+    const name = await provider.review(refinePrompt ? refinePrompt(prompt, menu) : prompt, { signal: reviewSignal });
     reviewSignal.throwIfAborted();
     if (!menu.includes(name)) return skip('invalid_review');
     return name === 'defer' ? pass('review') : { kind: 'proposal', planId: name, method: 'review' };

@@ -1,0 +1,36 @@
+{
+  "selected": "hk-v3.json",
+  "selection": "Highest development accuracy on all 140, no new misses on defer. Freeze before scoring this separate 280-question evaluation.",
+  "primary": "hkFull",
+  "baseline": "original",
+  "comparisons": [
+    "routing",
+    "hkPrompt"
+  ],
+  "count": 280,
+  "targetCorrect": 266,
+  "sets": {
+    "hk-blind-a.json": "2526ecffbf174d5f457c1556c0de8bafb6856d75a3d4f13c66ddc14fd1ebfb8c",
+    "hk-blind-b.json": "d29947c6a94ddf488b95ad67a4cd8dda5b81f4c68aa265458e388ad0edec2106"
+  },
+  "files": {
+    "repro/decision.mjs": "a967190d7719f970fa851a4197ee2981ef468b1c813a7ade86002f8fe2afab7d",
+    "tuning/teacher.mjs": "3b8949b8f40a5f13222e20e33f512233aba4cdacaf6e1f8cf8a146c5ad72a5d9",
+    "tuning/policy.mjs": "2d0e0cdde207b50d4e9d1f649e4d2aff0df186e93635bf1b23091a6ffc29d8c8",
+    "tuning/experiment.mjs": "a3ee6be2d1d7e507e86f6493380a6ce84ce6119b77f97f5b04cd8166b8190e89",
+    "tuning/hk.json": "11136d9fb4ef52fe03bd2b39e4063a9178c72bd8f6c1bf0520cd1ceaf3e28d24",
+    "tuning/en.json": "46f0c1dd147906b50cc01949bc342306ee2d08ba9a3cc5857ce34a6e879b250e",
+    "tuning/hk-v2.json": "538615edead6d4ea0cfcd3dd1ddf5f45161b76462733eaa16265f25a2139d5ce",
+    "tuning/en-v2.json": "fa07787951ced7d18060815da4651bd9c2ccccc26be48e4e6e969bbeef099fd7",
+    "tuning/hk-v3.json": "db333821ecca0e8400d53fb55cbdf47b62af5e09e4af322a01c61f34e0a54df9",
+    "tuning/en-v3.json": "f77308281a5f5a8d5419c49dd64d3f36cdd88c33247d70937d365e8d54993247",
+    "tuning/development.json.gz": "8c83916c0a743ed21e5e760c3e6605d0b1a432803058e667dd2a95e62dcf2e7d",
+    "tuning/feedback.json.gz": "0b19cc05d228c967c5a06d8312161b407adb5840fe04788c733f591628d02d7e",
+    "repro/benchmark.mjs": "d18144d2d35d86f9b713016c2966d1b411a37e7461fcf78f78a8d45025958778",
+    "repro/native.mjs": "a02b2d0a42bb1469978f019093672b5457d382ee048a81041ac067826e44263a",
+    "repro/intent.mjs": "76287c56b1909836885f2616bdb0f75f2ec3eff597aa5ff98b2d0699817d3c7c",
+    "repro/catalog.mjs": "e8739ff6c0cb3d828363912d24e36695af81abf022e665698ff3aedf1373c8c6",
+    "repro/examples.json": "909bdb7750eeba34fda7d19e0e20f95ad3048607b0b8a745abe69d6d291938c6",
+    "local-model.mjs": "1a8ffa2a3868d7c4f6600a7f1513e47a8393257d9ab56ebd4d36d161635f7621"
+  }
+}

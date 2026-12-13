@@ -1,0 +1,5 @@
+{
+  "help": "先搵請求入面有冇明確提到 MCP、工具、函數、API 等系統操作概念，有就標 tools。再睇有冇提到技能、SKILL.md、觸發詞、workflow 等技能概念，有就標 skills。兩類關鍵詞同時出現就標 both，唔好只揀其中一個。如果兩類都冇，純屬一般對話或知識查詢就標 direct。例如「個 tool 有咩參數，SKILL.md 點寫」同時有 tool 同 SKILL.md，應標 both。",
+  "page": "用戶提供 URL 並要求摘要該頁面內容就係 link。HK 天氣實時觀測就係 weather。需要登入、私有數據或無法存取嘅來源一律 defer，唔好假設可以讀到內容。",
+  "sheet": "用戶要求建立新試算表係 xlsx，即使話「空白」或「模板」都係。提及內容入面嘅日期或自動加總唔代表延遲執行。改已有檔案係 editxlsx，從 PDF 抽表格係 extract，唔好混淆。"
+}
