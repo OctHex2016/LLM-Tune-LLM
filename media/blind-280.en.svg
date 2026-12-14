@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="342" viewBox="0 0 1000 342" role="img" aria-label="First test set · Cantonese routing">
+<title>First test set · Cantonese routing</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Arial, Noto Sans CJK TC, PingFang TC, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="14" y="31" text-anchor="start" font-size="24" fill="#183449" font-weight="700">First test set · Cantonese routing</text>
+<text x="983" y="31" text-anchor="end" font-size="18" fill="#425e70" font-weight="600">Correct / 280</text>
+<path d="M318.4 78 L318.4 296" stroke="#d7e0e4" stroke-width="1"/>
+<text x="318.4" y="324" text-anchor="middle" font-size="17" fill="#425e70" font-weight="400">240</text>
+<path d="M435.4 78 L435.4 296" stroke="#d7e0e4" stroke-width="1"/>
+<text x="435.4" y="324" text-anchor="middle" font-size="17" fill="#425e70" font-weight="400">250</text>
+<path d="M552.4 78 L552.4 296" stroke="#d7e0e4" stroke-width="1"/>
+<text x="552.4" y="324" text-anchor="middle" font-size="17" fill="#425e70" font-weight="400">260</text>
+<path d="M669.4 78 L669.4 296" stroke="#d7e0e4" stroke-width="1"/>
+<text x="669.4" y="324" text-anchor="middle" font-size="17" fill="#425e70" font-weight="400">270</text>
+<path d="M786.4 78 L786.4 296" stroke="#d7e0e4" stroke-width="1"/>
+<text x="786.4" y="324" text-anchor="middle" font-size="17" fill="#425e70" font-weight="400">280</text>
+<text x="622.6" y="64" text-anchor="middle" font-size="18" fill="#ab4c27" font-weight="600">95% target · 266</text>
+<path d="M622.6 74 L622.6 296" stroke="#ab4c27" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="14" y="113" text-anchor="start" font-size="21" fill="#183449" font-weight="500">Original router</text>
+<circle cx="353.5" cy="106" r="10" fill="#183449" stroke="white" stroke-width="2"/>
+<text x="895" y="113" text-anchor="end" font-size="22" fill="#183449" font-weight="700">243</text>
+<text x="983" y="113" text-anchor="end" font-size="20" fill="#425e70" font-weight="400">86.8%</text>
+<text x="14" y="167" text-anchor="start" font-size="21" fill="#183449" font-weight="500">Rule changes only</text>
+<circle cx="388.6" cy="160" r="10" fill="#183449" stroke="white" stroke-width="2"/>
+<text x="895" y="167" text-anchor="end" font-size="22" fill="#183449" font-weight="700">246</text>
+<text x="983" y="167" text-anchor="end" font-size="20" fill="#425e70" font-weight="400">87.9%</text>
+<text x="14" y="221" text-anchor="start" font-size="21" fill="#183449" font-weight="500">Prompt changes only</text>
+<circle cx="470.5" cy="214" r="10" fill="#183449" stroke="white" stroke-width="2"/>
+<text x="895" y="221" text-anchor="end" font-size="22" fill="#183449" font-weight="700">253</text>
+<text x="983" y="221" text-anchor="end" font-size="20" fill="#425e70" font-weight="400">90.4%</text>
+<text x="14" y="275" text-anchor="start" font-size="21" fill="#006c61" font-weight="500">Rules and prompt</text>
+<circle cx="505.6" cy="268" r="10" fill="#006c61" stroke="white" stroke-width="2"/>
+<text x="895" y="275" text-anchor="end" font-size="22" fill="#006c61" font-weight="700">256</text>
+<text x="983" y="275" text-anchor="end" font-size="20" fill="#425e70" font-weight="400">91.4%</text>
+</g>
+</svg>

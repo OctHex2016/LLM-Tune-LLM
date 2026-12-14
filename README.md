@@ -1,6 +1,6 @@
 # LLM Tune LLM｜用廣東話試 Qwen4 揀工具
 
-[研究報告](PAPER.md) · [七頁 PDF](output/pdf/cantonese-routing.pdf) · [重播 280 題](study/README.md) · [直接改兩行權重](study/WEIGHT-EDIT.md)
+[English](README.en.md) · [研究報告](PAPER.md) · [七頁 PDF](output/pdf/cantonese-routing.pdf) · [重播 280 題](study/README.md) · [直接改兩行權重](study/WEIGHT-EDIT.md)
 
 > 過去一個鐘屯門落咗幾多毫米雨？
 

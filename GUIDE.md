@@ -1,5 +1,7 @@
 # 用 Qwen4 建議比重，再用程式驗證
 
+[English](GUIDE.en.md)
+
 > 呢頁講簡化版 `demo.mjs`（127／140）。要跑文章入面 134／140 嗰套判斷邏輯，請用 [reproduce.mjs 重現指南](REPRODUCE.md)。
 
 [返去睇廣東話文章](ORIGINAL.md) · [評分公式](rank.mjs) · [覆核選項](router.mjs) · [本機模型接駁](local-model.mjs)

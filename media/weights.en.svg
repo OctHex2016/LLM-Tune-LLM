@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="title desc">
+<title id="title">How the router weights the description and examples</title>
+<desc id="desc">The closest example receives half of the example score, the second 30% and the third 20%. The final score is the average of the description and example scores. The three examples therefore contribute 25%, 15% and 10% of the final score.</desc>
+<rect width="1000" height="250" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK TC, PingFang TC, sans-serif" fill="#183449" style="font-variant-numeric:tabular-nums">
+  <text x="14" y="31" font-size="24" font-weight="700">How the router scores a candidate</text>
+  <g font-size="21" font-weight="600">
+    <text x="14" y="94">1. Example score</text>
+    <text x="14" y="166">2. Final score</text>
+  </g>
+  <rect x="264" y="60" width="360" height="54" fill="#006c61"/>
+  <rect x="624" y="60" width="216" height="54" fill="#b1d8d2"/>
+  <rect x="840" y="60" width="144" height="54" fill="#e0efed"/>
+  <rect x="264" y="132" width="360" height="54" fill="#183449"/>
+  <rect x="624" y="132" width="360" height="54" fill="#006c61"/>
+  <g text-anchor="middle" font-size="20" font-weight="600">
+    <text x="444" y="94" fill="#fff">Closest · 50%</text>
+    <text x="732" y="94">Second · 30%</text>
+    <text x="912" y="94">Third · 20%</text>
+    <text x="444" y="166" fill="#fff">Description · 50%</text>
+    <text x="804" y="166" fill="#fff">Examples · 50%</text>
+  </g>
+  <text x="14" y="228" font-size="19" fill="#425e70">In order of similarity, the three examples contribute 25%, 15% and 10% of the final score.</text>
+</g>
+</svg>

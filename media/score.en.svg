@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="284" viewBox="0 0 1000 284" role="img" aria-labelledby="title desc">
+<title id="title">Routing accuracy on the original 140 requests</title>
+<desc id="desc">The router met the 95% target overall at 134 out of 140. It got 69 of 70 English requests right and 65 of 70 Cantonese or mixed requests right. The latter group fell short of the target.</desc>
+<rect width="1000" height="284" fill="#fff"/>
+<g font-family="Arial, Noto Sans CJK TC, PingFang TC, sans-serif" fill="#183449" style="font-variant-numeric:tabular-nums">
+  <text x="14" y="31" font-size="24" font-weight="700">Original router · Accuracy by language</text>
+  <g font-size="18" font-weight="600" fill="#425e70" text-anchor="end">
+    <text x="880" y="64">Correct / total</text>
+    <text x="984" y="64">Accuracy</text>
+  </g>
+  <g text-anchor="middle">
+    <path d="M312 78V238 M417 78V238 M627 78V238 M732 78V238" stroke="#d7e0e4"/>
+    <text x="522" y="64" font-size="18" font-weight="600" fill="#ab4c27">95% target</text>
+    <path d="M522 74V238" stroke="#ab4c27" stroke-width="2" stroke-dasharray="6 4"/>
+    <g font-size="17" fill="#425e70">
+      <text x="312" y="266">90%</text>
+      <text x="417" y="266">92.5%</text>
+      <text x="522" y="266">95%</text>
+      <text x="627" y="266">97.5%</text>
+      <text x="732" y="266">100%</text>
+    </g>
+  </g>
+  <g font-size="21" font-weight="500">
+    <text x="14" y="113">English</text>
+    <text x="14" y="167">Cantonese or mixed</text>
+    <text x="14" y="221" fill="#006c61" font-weight="700">Overall</text>
+  </g>
+  <g stroke="#fff" stroke-width="2">
+    <circle cx="672" cy="106" r="10"/>
+    <circle cx="432" cy="160" r="10"/>
+    <circle cx="552" cy="214" r="10" fill="#006c61"/>
+  </g>
+  <g text-anchor="end" font-size="22" font-weight="700">
+    <text x="880" y="113">69 / 70</text>
+    <text x="880" y="167">65 / 70</text>
+    <text x="880" y="221" fill="#006c61">134 / 140</text>
+  </g>
+  <g text-anchor="end" font-size="20" fill="#425e70">
+    <text x="984" y="113">98.6%</text>
+    <text x="984" y="167">92.9%</text>
+    <text x="984" y="221">95.7%</text>
+  </g>
+</g>
+</svg>

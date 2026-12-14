@@ -1,5 +1,7 @@
 # 改兩行權重，點樣令 Qwen4 揀另一個答案？
 
+[English](WEIGHT-EDIT.en.md)
+
 [Takehi 等人嘅實驗 8](https://rikiyat.github.io/blog/weight-space-programming/)用 Qwen3.5-0.8B 測試推理重複嘅問題。佢哋畀 Astra 喺 Python 檢查模型，直接改中間層權重，冇用梯度下降。
 
 我哋呢度用 **Qwen4-35B-A3B-4bit**。可以用同一條舊題睇兩件事。

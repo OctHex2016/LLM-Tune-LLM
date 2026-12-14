@@ -1,6 +1,6 @@
 # Qwen4 改完自己嘅提示詞，點知有冇用？
 
-[睇返篇文](../README.md) · [最初 140 題](../REPRODUCE.md) · [第一批廣東話題](hk-blind-a.json) · [第二批廣東話題](hk-confirm-a.json)
+[English](README.en.md) · [睇返篇文](../README.md) · [最初 140 題](../REPRODUCE.md) · [第一批廣東話題](hk-blind-a.json) · [第二批廣東話題](hk-confirm-a.json)
 
 呢度用同一個 `Qwen4-35B-A3B-4bit` 做兩份工。做老師嗰次，佢睇舊錯例，寫新嘅分類指引。做學生嗰次，另開一個請求，用嗰份指引揀標籤。兩次都喺同一部 Mac 跑，唔使同時載入兩個大模型。學到嘅內容保留喺文字檔，冇寫入模型權重。
 

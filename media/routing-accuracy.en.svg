@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="254" viewBox="0 0 1000 254" role="img" aria-label="Accuracy on 280 Cantonese requests with 95% Wilson intervals">
+<title>Accuracy on 280 Cantonese requests with 95% Wilson intervals</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Arial, Noto Sans CJK TC, PingFang TC, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="0" y="25" text-anchor="start" font-size="18" fill="#425e70" font-weight="400">Condition</text>
+<text x="981" y="25" text-anchor="end" font-size="18" fill="#425e70" font-weight="400">Accuracy and 95% interval</text>
+<path d="M225 45 L225 213" stroke="#d7e0e4" stroke-width="1"/>
+<text x="225" y="239" text-anchor="middle" font-size="18" fill="#425e70" font-weight="400">88%</text>
+<path d="M305 45 L305 213" stroke="#d7e0e4" stroke-width="1"/>
+<text x="305" y="239" text-anchor="middle" font-size="18" fill="#425e70" font-weight="400">90%</text>
+<path d="M385 45 L385 213" stroke="#d7e0e4" stroke-width="1"/>
+<text x="385" y="239" text-anchor="middle" font-size="18" fill="#425e70" font-weight="400">92%</text>
+<path d="M465 45 L465 213" stroke="#d7e0e4" stroke-width="1"/>
+<text x="465" y="239" text-anchor="middle" font-size="18" fill="#425e70" font-weight="400">94%</text>
+<path d="M545 45 L545 213" stroke="#d7e0e4" stroke-width="1"/>
+<text x="545" y="239" text-anchor="middle" font-size="18" fill="#425e70" font-weight="400">96%</text>
+<path d="M625 45 L625 213" stroke="#d7e0e4" stroke-width="1"/>
+<text x="625" y="239" text-anchor="middle" font-size="18" fill="#425e70" font-weight="400">98%</text>
+<path d="M705 45 L705 213" stroke="#d7e0e4" stroke-width="1"/>
+<text x="705" y="239" text-anchor="middle" font-size="18" fill="#425e70" font-weight="400">100%</text>
+<text x="505" y="25" text-anchor="middle" font-size="18" fill="#ab4c27" font-weight="700">95% target</text>
+<path d="M505 39 L505 214" stroke="#ab4c27" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="0" y="77" text-anchor="start" font-size="22" fill="#183449" font-weight="700">A</text>
+<text x="37" y="77" text-anchor="start" font-size="21" fill="#183449" font-weight="500">Qwen4 guide</text>
+<path d="M274.2 70 L518.2 70" stroke="#183449" stroke-width="3"/>
+<path d="M274.2 63 L274.2 77" stroke="#183449" stroke-width="2"/>
+<path d="M518.2 63 L518.2 77" stroke="#183449" stroke-width="2"/>
+<circle cx="419.29" cy="70" r="9" fill="#183449" stroke="white" stroke-width="2"/>
+<text x="819" y="77" text-anchor="end" font-size="21" fill="#183449" font-weight="700">92.86%</text>
+<text x="984" y="77" text-anchor="end" font-size="18" fill="#425e70" font-weight="400">89.23–95.33%</text>
+<text x="0" y="134" text-anchor="start" font-size="22" fill="#183449" font-weight="700">B</text>
+<text x="37" y="134" text-anchor="start" font-size="21" fill="#183449" font-weight="500">Astra guide</text>
+<path d="M447 127 L627 127" stroke="#183449" stroke-width="3"/>
+<path d="M447 120 L447 134" stroke="#183449" stroke-width="2"/>
+<path d="M627 120 L627 134" stroke="#183449" stroke-width="2"/>
+<circle cx="562.14" cy="127" r="9" fill="#183449" stroke="white" stroke-width="2"/>
+<text x="819" y="134" text-anchor="end" font-size="21" fill="#183449" font-weight="700">96.43%</text>
+<text x="984" y="134" text-anchor="end" font-size="18" fill="#425e70" font-weight="400">93.55–98.05%</text>
+<text x="0" y="191" text-anchor="start" font-size="22" fill="#006c61" font-weight="700">C</text>
+<text x="37" y="191" text-anchor="start" font-size="21" fill="#006c61" font-weight="500">Astra + LoRA</text>
+<path d="M540.6 184 L674.2 184" stroke="#006c61" stroke-width="3"/>
+<path d="M540.6 177 L540.6 191" stroke="#006c61" stroke-width="2"/>
+<path d="M674.2 177 L674.2 191" stroke="#006c61" stroke-width="2"/>
+<circle cx="633.57" cy="184" r="9" fill="#006c61" stroke="white" stroke-width="2"/>
+<text x="819" y="191" text-anchor="end" font-size="21" fill="#006c61" font-weight="700">98.21%</text>
+<text x="984" y="191" text-anchor="end" font-size="18" fill="#425e70" font-weight="400">95.89–99.23%</text>
+</g>
+</svg>

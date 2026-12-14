@@ -4,7 +4,7 @@
 
 OctHex2016　·　LLM Tune LLM　·　2026 年 12 月 14 日　·　技術報告 v1.0，未經同行評審
 
-[下載 PDF](output/pdf/cantonese-routing.pdf)　·　[實驗資料與程式](study/README.md)　·　[廣東話教學](README.md)
+[English](PAPER.en.md)　·　[下載 PDF](output/pdf/cantonese-routing.pdf)　·　[實驗資料與程式](study/README.md)　·　[廣東話教學](README.md)
 
 ## 摘要
 

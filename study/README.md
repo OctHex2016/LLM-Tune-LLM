@@ -1,6 +1,6 @@
 # 同一批 280 題，三種做法
 
-[論文](../PAPER.md) · [PDF](../output/pdf/cantonese-routing.pdf) · [訓練程式](mlx/README.md) · [直接修改權重示範](WEIGHT-EDIT.md)
+[English](README.en.md) · [論文](../PAPER.md) · [PDF](../output/pdf/cantonese-routing.pdf) · [訓練程式](mlx/README.md) · [直接修改權重示範](WEIGHT-EDIT.md)
 
 三組均由 **Qwen4-35B-A3B-4bit** 分類。每條問題只揀一個標籤，冇執行任何工具。Qwen3.5-0.8B 只出現喺論文引用嘅另一項研究。
 
