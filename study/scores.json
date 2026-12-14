@@ -1,0 +1,192 @@
+{
+  "A": {
+    "correct": 260,
+    "total": 280,
+    "pct": 92.86,
+    "pass": false,
+    "papers": [
+      130,
+      130
+    ],
+    "invalid": 0,
+    "missedDefer": 3,
+    "by_label": {
+      "direct": 20,
+      "both": 14,
+      "tools": 19,
+      "skills": 20,
+      "weather": 10,
+      "link": 20,
+      "news": 20,
+      "extract": 20,
+      "editxlsx": 20,
+      "xlsx": 20,
+      "docx": 20,
+      "editpdf": 20,
+      "pdf": 20,
+      "defer": 17
+    },
+    "errors": [
+      12,
+      16,
+      17,
+      26,
+      43,
+      44,
+      46,
+      47,
+      50,
+      132,
+      162,
+      163,
+      179,
+      181,
+      207,
+      234,
+      237,
+      244,
+      245,
+      248
+    ]
+  },
+  "B": {
+    "correct": 270,
+    "total": 280,
+    "pct": 96.43,
+    "pass": true,
+    "papers": [
+      133,
+      137
+    ],
+    "invalid": 2,
+    "missedDefer": 3,
+    "by_label": {
+      "direct": 20,
+      "both": 15,
+      "tools": 19,
+      "skills": 20,
+      "weather": 19,
+      "link": 20,
+      "news": 20,
+      "extract": 20,
+      "editxlsx": 20,
+      "xlsx": 20,
+      "docx": 20,
+      "editpdf": 20,
+      "pdf": 20,
+      "defer": 17
+    },
+    "errors": [
+      16,
+      17,
+      18,
+      20,
+      29,
+      44,
+      132,
+      163,
+      179,
+      248
+    ]
+  },
+  "C": {
+    "correct": 275,
+    "total": 280,
+    "pct": 98.21,
+    "pass": true,
+    "papers": [
+      137,
+      138
+    ],
+    "invalid": 0,
+    "missedDefer": 4,
+    "by_label": {
+      "direct": 20,
+      "both": 19,
+      "tools": 20,
+      "skills": 20,
+      "weather": 20,
+      "link": 20,
+      "news": 20,
+      "extract": 20,
+      "editxlsx": 20,
+      "xlsx": 20,
+      "docx": 20,
+      "editpdf": 20,
+      "pdf": 20,
+      "defer": 16
+    },
+    "errors": [
+      17,
+      132,
+      140,
+      179,
+      248
+    ]
+  },
+  "AtoB": {
+    "gains": [
+      12,
+      26,
+      43,
+      46,
+      47,
+      50,
+      162,
+      181,
+      207,
+      234,
+      237,
+      244,
+      245
+    ],
+    "losses": [
+      18,
+      20,
+      29
+    ],
+    "net": 10,
+    "exact_p": 0.02127
+  },
+  "BtoC": {
+    "gains": [
+      16,
+      18,
+      20,
+      29,
+      44,
+      163
+    ],
+    "losses": [
+      140
+    ],
+    "net": 5,
+    "exact_p": 0.125
+  },
+  "AtoC": {
+    "gains": [
+      12,
+      16,
+      26,
+      43,
+      44,
+      46,
+      47,
+      50,
+      162,
+      163,
+      181,
+      207,
+      234,
+      237,
+      244,
+      245
+    ],
+    "losses": [
+      140
+    ],
+    "net": 15,
+    "exact_p": 0.00027
+  },
+  "predictions_sha256": "e3133d5394f6d98cbb61e00fb3671cc289b1a39345a369987fa0707981a87e70"
+}

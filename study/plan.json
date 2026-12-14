@@ -1,0 +1,10 @@
+{
+ "model":"mlx-community/Qwen4-35B-A3B-4bit",
+ "teacher":"gpt-6.3-astra",
+ "arms":["Qwen4 guide and examples","Astra guide and same examples","Astra guide with same examples and 4-bit head LoRA"],
+ "fresh":"Two separate new synthetic HK papers, each balanced 14 x 10. No labels transmitted to inference. All invalid outputs count as misses. Compare three scores and paired changes. Aim >=266/280. Check missed defer and weather.",
+ "student":"identical isolated MLX, one text prefix per instruction in memory, no thinking or MTP, EOS/newline or up to 8 tokens, greedy, no grammar restrictions",
+ "training":"Two previous 280-item HK sets, excluding demo overlap. Split by SHA, 10 per class to development validation, remainder train. Previously visible to prompt development. Train on answer and EOS only with frozen local quantized 4-bit model, cached hidden states, full vocabulary head only, no fusion.",
+ "seed":140280, "rank":4, "alpha":8,"learning_rate":0.0003,"batch_tokens":32, "epochs":6,
+ "selection":"Lowest validation mean answer-token cross entropy over 6 epochs. Compare to unmodified B even if no improvement."
+}
