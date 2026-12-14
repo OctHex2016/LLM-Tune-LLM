@@ -1,6 +1,6 @@
 # LLM Tune LLM | How Qwen4 routes Cantonese requests
 
-[繁體中文](README.md) · [Research paper](PAPER.en.md) · [Seven-page PDF](output/pdf/cantonese-routing.en.pdf) · [Replay the study](study/README.en.md) · [Edit two rows of weights](study/WEIGHT-EDIT.en.md)
+[繁體中文](README.md) · [Research paper](PAPER.en.md) · [Replay the study](study/README.en.md) · [Edit two rows of weights](study/WEIGHT-EDIT.en.md)
 
 > How many millimetres of rain fell in Tuen Mun over the past hour?
 

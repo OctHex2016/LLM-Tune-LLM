@@ -1,6 +1,6 @@
 # Three ways to route the same 280 Cantonese requests
 
-[Paper](../PAPER.en.md) · [PDF](../output/pdf/cantonese-routing.en.pdf) · [Run the MLX experiment](mlx/README.en.md) · [Edit two weight rows](WEIGHT-EDIT.en.md) · [繁體中文](README.md)
+[Paper](../PAPER.en.md) · [Run the MLX experiment](mlx/README.en.md) · [Edit two weight rows](WEIGHT-EDIT.en.md) · [繁體中文](README.md)
 
 **Qwen4-35B-A3B-4bit** classified the same 280 synthetic Cantonese requests in all three conditions. It chose one of 14 labels per request. No tools ran. Qwen3.5-0.8B appears only in a separate study cited in the paper.
 
